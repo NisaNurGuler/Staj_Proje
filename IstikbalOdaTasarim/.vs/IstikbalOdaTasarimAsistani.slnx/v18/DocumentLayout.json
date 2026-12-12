@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nisanur.guler\\Desktop\\Proje\\IstikbalOdaTasarim\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{97D90A4A-0E7B-AA4F-6CFF-9392CA04B6B3}|IstikbalOdaTasarim\\IstikbalOdaTasarimAsistani.csproj|c:\\users\\nisanur.guler\\desktop\\proje\\istikbalodatasarim\\istikbalodatasarim\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D90A4A-0E7B-AA4F-6CFF-9392CA04B6B3}|IstikbalOdaTasarim\\IstikbalOdaTasarimAsistani.csproj|solutionrelative:istikbalodatasarim\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D90A4A-0E7B-AA4F-6CFF-9392CA04B6B3}|IstikbalOdaTasarim\\IstikbalOdaTasarimAsistani.csproj|c:\\users\\nisanur.guler\\desktop\\proje\\istikbalodatasarim\\istikbalodatasarim\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D90A4A-0E7B-AA4F-6CFF-9392CA04B6B3}|IstikbalOdaTasarim\\IstikbalOdaTasarimAsistani.csproj|solutionrelative:istikbalodatasarim\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D90A4A-0E7B-AA4F-6CFF-9392CA04B6B3}|IstikbalOdaTasarim\\IstikbalOdaTasarimAsistani.csproj|c:\\users\\nisanur.guler\\desktop\\proje\\istikbalodatasarim\\istikbalodatasarim\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D90A4A-0E7B-AA4F-6CFF-9392CA04B6B3}|IstikbalOdaTasarim\\IstikbalOdaTasarimAsistani.csproj|solutionrelative:istikbalodatasarim\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D90A4A-0E7B-AA4F-6CFF-9392CA04B6B3}|IstikbalOdaTasarim\\IstikbalOdaTasarimAsistani.csproj|c:\\users\\nisanur.guler\\desktop\\proje\\istikbalodatasarim\\istikbalodatasarim\\controllers\\tasarimapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D90A4A-0E7B-AA4F-6CFF-9392CA04B6B3}|IstikbalOdaTasarim\\IstikbalOdaTasarimAsistani.csproj|solutionrelative:istikbalodatasarim\\controllers\\tasarimapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D90A4A-0E7B-AA4F-6CFF-9392CA04B6B3}|IstikbalOdaTasarim\\IstikbalOdaTasarimAsistani.csproj|c:\\users\\nisanur.guler\\desktop\\proje\\istikbalodatasarim\\istikbalodatasarim\\hubs\\notificationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D90A4A-0E7B-AA4F-6CFF-9392CA04B6B3}|IstikbalOdaTasarim\\IstikbalOdaTasarimAsistani.csproj|solutionrelative:istikbalodatasarim\\hubs\\notificationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{088B052A-F602-49B6-927D-BA6DC95B0DB4}|\u0130stikbalOdaTasarimAsistani.Tests\\\u0130stikbalOdaTasarimAsistani.Tests.csproj|c:\\users\\nisanur.guler\\desktop\\proje\\istikbalodatasarim\\\u0130stikbalodatasarimasistani.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{088B052A-F602-49B6-927D-BA6DC95B0DB4}|\u0130stikbalOdaTasarimAsistani.Tests\\\u0130stikbalOdaTasarimAsistani.Tests.csproj|solutionrelative:\u0130stikbalodatasarimasistani.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D90A4A-0E7B-AA4F-6CFF-9392CA04B6B3}|IstikbalOdaTasarim\\IstikbalOdaTasarimAsistani.csproj|c:\\users\\nisanur.guler\\desktop\\proje\\istikbalodatasarim\\istikbalodatasarim\\filters\\filter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D90A4A-0E7B-AA4F-6CFF-9392CA04B6B3}|IstikbalOdaTasarim\\IstikbalOdaTasarimAsistani.csproj|solutionrelative:istikbalodatasarim\\filters\\filter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D90A4A-0E7B-AA4F-6CFF-9392CA04B6B3}|IstikbalOdaTasarim\\IstikbalOdaTasarimAsistani.csproj|c:\\users\\nisanur.guler\\desktop\\proje\\istikbalodatasarim\\istikbalodatasarim\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D90A4A-0E7B-AA4F-6CFF-9392CA04B6B3}|IstikbalOdaTasarim\\IstikbalOdaTasarimAsistani.csproj|solutionrelative:istikbalodatasarim\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nisanur.guler\\Desktop\\Proje\\IstikbalOdaTasarim\\IstikbalOdaTasarim\\Program.cs",
+              "RelativeDocumentMoniker": "IstikbalOdaTasarim\\Program.cs",
+              "ToolTip": "C:\\Users\\nisanur.guler\\Desktop\\Proje\\IstikbalOdaTasarim\\IstikbalOdaTasarim\\Program.cs",
+              "RelativeToolTip": "IstikbalOdaTasarim\\Program.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAAAK0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T10:42:12.695Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\nisanur.guler\\Desktop\\Proje\\IstikbalOdaTasarim\\IstikbalOdaTasarim\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "IstikbalOdaTasarim\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\nisanur.guler\\Desktop\\Proje\\IstikbalOdaTasarim\\IstikbalOdaTasarim\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "IstikbalOdaTasarim\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-06T05:43:17.714Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\nisanur.guler\\Desktop\\Proje\\IstikbalOdaTasarim\\IstikbalOdaTasarim\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "IstikbalOdaTasarim\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\nisanur.guler\\Desktop\\Proje\\IstikbalOdaTasarim\\IstikbalOdaTasarim\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "IstikbalOdaTasarim\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACAAAADZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T10:42:14.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NotificationHub.cs",
+              "DocumentMoniker": "C:\\Users\\nisanur.guler\\Desktop\\Proje\\IstikbalOdaTasarim\\IstikbalOdaTasarim\\Hubs\\NotificationHub.cs",
+              "RelativeDocumentMoniker": "IstikbalOdaTasarim\\Hubs\\NotificationHub.cs",
+              "ToolTip": "C:\\Users\\nisanur.guler\\Desktop\\Proje\\IstikbalOdaTasarim\\IstikbalOdaTasarim\\Hubs\\NotificationHub.cs",
+              "RelativeToolTip": "IstikbalOdaTasarim\\Hubs\\NotificationHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T10:27:50.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TasarimApiController.cs",
+              "DocumentMoniker": "C:\\Users\\nisanur.guler\\Desktop\\Proje\\IstikbalOdaTasarim\\IstikbalOdaTasarim\\Controllers\\TasarimApiController.cs",
+              "RelativeDocumentMoniker": "IstikbalOdaTasarim\\Controllers\\TasarimApiController.cs",
+              "ToolTip": "C:\\Users\\nisanur.guler\\Desktop\\Proje\\IstikbalOdaTasarim\\IstikbalOdaTasarim\\Controllers\\TasarimApiController.cs",
+              "RelativeToolTip": "IstikbalOdaTasarim\\Controllers\\TasarimApiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T07:56:35.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\nisanur.guler\\Desktop\\Proje\\IstikbalOdaTasarim\\\u0130stikbalOdaTasarimAsistani.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "\u0130stikbalOdaTasarimAsistani.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\nisanur.guler\\Desktop\\Proje\\IstikbalOdaTasarim\\\u0130stikbalOdaTasarimAsistani.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "\u0130stikbalOdaTasarimAsistani.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAewBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T10:42:29.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Filter.cs",
+              "DocumentMoniker": "C:\\Users\\nisanur.guler\\Desktop\\Proje\\IstikbalOdaTasarim\\IstikbalOdaTasarim\\Filters\\Filter.cs",
+              "RelativeDocumentMoniker": "IstikbalOdaTasarim\\Filters\\Filter.cs",
+              "ToolTip": "C:\\Users\\nisanur.guler\\Desktop\\Proje\\IstikbalOdaTasarim\\IstikbalOdaTasarim\\Filters\\Filter.cs",
+              "RelativeToolTip": "IstikbalOdaTasarim\\Filters\\Filter.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T08:40:14.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\nisanur.guler\\Desktop\\Proje\\IstikbalOdaTasarim\\IstikbalOdaTasarim\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "IstikbalOdaTasarim\\Data\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\nisanur.guler\\Desktop\\Proje\\IstikbalOdaTasarim\\IstikbalOdaTasarim\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "IstikbalOdaTasarim\\Data\\DbInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T06:43:39.41Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

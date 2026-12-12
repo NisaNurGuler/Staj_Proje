@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="IstikbalOdaTasarim/IstikbalOdaTasarimAsistani.csproj" />
+  <Project Path="İstikbalOdaTasarimAsistani.Tests/İstikbalOdaTasarimAsistani.Tests.csproj" Id="088b052a-f602-49b6-927d-ba6dc95b0db4" />
+</Solution>

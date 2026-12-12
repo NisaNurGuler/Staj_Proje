@@ -1,0 +1,1199 @@
+2026-08-04 09:26:31.594 +03:00 [INF] User profile is available. Using 'C:\Users\nisanur.guler\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-04 09:26:32.751 +03:00 [INF] Now listening on: https://localhost:7212
+2026-08-04 09:26:32.756 +03:00 [INF] Now listening on: http://localhost:5106
+2026-08-04 09:26:33.140 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-04 09:26:33.169 +03:00 [INF] Hosting environment: Development
+2026-08-04 09:26:33.171 +03:00 [INF] Content root path: C:\Users\nisanur.guler\Desktop\Proje\IstikbalOdaTasarim\IstikbalOdaTasarim
+2026-08-04 09:26:34.432 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/ - null null
+2026-08-04 09:26:35.280 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:26:35.320 +03:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:26:37.401 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:26:37.422 +03:00 [INF] Ana sayfa ziyaret edildi
+2026-08-04 09:26:37.492 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 46.3678ms.
+2026-08-04 09:26:37.532 +03:00 [INF] Executing ViewResult, running view Index.
+2026-08-04 09:26:38.548 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/ - null null
+2026-08-04 09:26:38.548 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - null null
+2026-08-04 09:26:38.575 +03:00 [INF] Executed ViewResult - view Index executed in 1047.9537ms.
+2026-08-04 09:26:38.582 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:26:38.589 +03:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:26:38.598 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) in 3265.8757ms
+2026-08-04 09:26:38.598 +03:00 [INF] HTTP GET /IstikbalOdaTasarim.styles.css responded 404 in 11.9512 ms
+2026-08-04 09:26:38.607 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 09:26:38.611 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:26:38.622 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - 404 0 null 72.7032ms
+2026-08-04 09:26:38.635 +03:00 [INF] HTTP GET / responded 200 in 3789.0747 ms
+2026-08-04 09:26:38.638 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 09:26:38.649 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7212/IstikbalOdaTasarim.styles.css, Response status code: 404
+2026-08-04 09:26:38.669 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:26:38.684 +03:00 [INF] Ana sayfa ziyaret edildi
+2026-08-04 09:26:38.686 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/ - 200 null text/html; charset=utf-8 4292.8526ms
+2026-08-04 09:26:38.688 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 4.0581ms.
+2026-08-04 09:26:38.710 +03:00 [INF] Executing ViewResult, running view Index.
+2026-08-04 09:26:38.764 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 156.9086ms
+2026-08-04 09:26:38.787 +03:00 [INF] Executed ViewResult - view Index executed in 82.203ms.
+2026-08-04 09:26:38.801 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) in 201.6894ms
+2026-08-04 09:26:38.803 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:26:38.805 +03:00 [INF] HTTP GET / responded 200 in 233.1911 ms
+2026-08-04 09:26:38.815 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/ - 200 null text/html; charset=utf-8 267.3802ms
+2026-08-04 09:26:38.901 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/Home/GetCartItems - null null
+2026-08-04 09:26:38.905 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 267.3721ms
+2026-08-04 09:26:38.939 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:26:38.983 +03:00 [INF] Route matched with {action = "GetCartItems", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetCartItems() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:26:39.014 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:26:39.030 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.JsonResult in 9.3457ms.
+2026-08-04 09:26:39.043 +03:00 [INF] Executing JsonResult, writing value of type '<>f__AnonymousType5`4[[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[<>f__AnonymousType4`5[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], IstikbalOdaTasarimAsistani, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 09:26:39.103 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani) in 114.8167ms
+2026-08-04 09:26:39.112 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:26:39.115 +03:00 [INF] HTTP GET /Home/GetCartItems responded 200 in 194.4522 ms
+2026-08-04 09:26:39.121 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/Home/GetCartItems - 200 null application/json; charset=utf-8 220.9155ms
+2026-08-04 09:26:41.227 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/Home/Login - null null
+2026-08-04 09:26:41.261 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:26:41.270 +03:00 [INF] Route matched with {action = "Login", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:26:41.299 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:26:41.304 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 1.3061ms.
+2026-08-04 09:26:41.316 +03:00 [INF] Executing ViewResult, running view Login.
+2026-08-04 09:26:41.359 +03:00 [INF] Executed ViewResult - view Login executed in 47.1946ms.
+2026-08-04 09:26:41.363 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani) in 83.6373ms
+2026-08-04 09:26:41.367 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:26:41.412 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 09:26:41.424 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 09:26:41.482 +03:00 [INF] HTTP GET /Home/Login responded 200 in 229.4647 ms
+2026-08-04 09:26:41.523 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/Home/Login - 200 null text/html; charset=utf-8 297.2925ms
+2026-08-04 09:26:41.501 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 88.8854ms
+2026-08-04 09:26:41.548 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 123.2895ms
+2026-08-04 09:26:53.289 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7212/api/TasarimApi/login - application/json 42
+2026-08-04 09:26:53.307 +03:00 [INF] CORS policy execution successful.
+2026-08-04 09:26:53.310 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:26:53.333 +03:00 [INF] Route matched with {action = "Login", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(IstikbalOdaTasarimAsistani.Controllers.LoginModel) on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:26:53.404 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:26:53.581 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7212/api/TasarimApi/login - application/json 42
+2026-08-04 09:26:53.588 +03:00 [INF] CORS policy execution successful.
+2026-08-04 09:26:53.589 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:26:53.590 +03:00 [INF] Route matched with {action = "Login", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(IstikbalOdaTasarimAsistani.Controllers.LoginModel) on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:26:53.608 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:26:54.831 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7212/api/TasarimApi/login - application/json 42
+2026-08-04 09:26:54.840 +03:00 [INF] CORS policy execution successful.
+2026-08-04 09:26:54.842 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:26:54.848 +03:00 [INF] Route matched with {action = "Login", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(IstikbalOdaTasarimAsistani.Controllers.LoginModel) on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:26:54.873 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:26:55.927 +03:00 [INF] Executed DbCommand (171ms) [Parameters=[@__ToLower_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`Eposta`, `u`.`KullaniciAdi`, `u`.`Role`, `u`.`SifreHash`
+FROM `Users` AS `u`
+WHERE LOWER(`u`.`KullaniciAdi`) = @__ToLower_0
+LIMIT 1
+2026-08-04 09:26:55.927 +03:00 [INF] Executed DbCommand (172ms) [Parameters=[@__ToLower_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`Eposta`, `u`.`KullaniciAdi`, `u`.`Role`, `u`.`SifreHash`
+FROM `Users` AS `u`
+WHERE LOWER(`u`.`KullaniciAdi`) = @__ToLower_0
+LIMIT 1
+2026-08-04 09:26:55.927 +03:00 [INF] Executed DbCommand (171ms) [Parameters=[@__ToLower_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`Eposta`, `u`.`KullaniciAdi`, `u`.`Role`, `u`.`SifreHash`
+FROM `Users` AS `u`
+WHERE LOWER(`u`.`KullaniciAdi`) = @__ToLower_0
+LIMIT 1
+2026-08-04 09:26:56.227 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2820.2828ms.
+2026-08-04 09:26:56.227 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2615.8232ms.
+2026-08-04 09:26:56.227 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1348.3243ms.
+2026-08-04 09:26:56.245 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 09:26:56.245 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 09:26:56.245 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 09:26:56.257 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) in 1403.6928ms
+2026-08-04 09:26:56.257 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) in 2663.685ms
+2026-08-04 09:26:56.257 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) in 2920.5901ms
+2026-08-04 09:26:56.262 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:26:56.265 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:26:56.268 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:26:56.271 +03:00 [INF] HTTP POST /api/TasarimApi/login responded 200 in 1430.8429 ms
+2026-08-04 09:26:56.272 +03:00 [INF] HTTP POST /api/TasarimApi/login responded 200 in 2687.0612 ms
+2026-08-04 09:26:56.275 +03:00 [INF] HTTP POST /api/TasarimApi/login responded 200 in 2972.1129 ms
+2026-08-04 09:26:56.315 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7212/api/TasarimApi/login - 200 null application/json; charset=utf-8 3026.5896ms
+2026-08-04 09:26:56.316 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7212/api/TasarimApi/login - 200 null application/json; charset=utf-8 2734.5193ms
+2026-08-04 09:26:56.315 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7212/api/TasarimApi/login - 200 null application/json; charset=utf-8 1490.3295ms
+2026-08-04 09:26:56.334 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/index.html - null null
+2026-08-04 09:26:56.346 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/index.html - null null
+2026-08-04 09:26:56.483 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/index.html - 200 null text/html;charset=utf-8 149.1333ms
+2026-08-04 09:26:56.490 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/index.html - 200 null text/html;charset=utf-8 143.8068ms
+2026-08-04 09:26:56.509 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 09:26:56.548 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 09:26:56.577 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 69.3479ms
+2026-08-04 09:26:56.593 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 44.182ms
+2026-08-04 09:26:56.653 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/v1/swagger.json - null null
+2026-08-04 09:26:56.698 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/favicon-32x32.png - null null
+2026-08-04 09:26:56.761 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 107.9221ms
+2026-08-04 09:26:56.972 +03:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2026-08-04 09:26:56.990 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/favicon-32x32.png - 200 628 image/png 291.4974ms
+2026-08-04 09:27:17.759 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 09:27:17.792 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 32.9652ms
+2026-08-04 09:27:26.018 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7212/api/TasarimApi/login - application/json 42
+2026-08-04 09:27:26.023 +03:00 [INF] CORS policy execution successful.
+2026-08-04 09:27:26.025 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:27:26.027 +03:00 [INF] Route matched with {action = "Login", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(IstikbalOdaTasarimAsistani.Controllers.LoginModel) on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:27:26.046 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:27:26.061 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[@__ToLower_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`Eposta`, `u`.`KullaniciAdi`, `u`.`Role`, `u`.`SifreHash`
+FROM `Users` AS `u`
+WHERE LOWER(`u`.`KullaniciAdi`) = @__ToLower_0
+LIMIT 1
+2026-08-04 09:27:26.069 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.UnauthorizedObjectResult in 20.3617ms.
+2026-08-04 09:27:26.073 +03:00 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType8`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 09:27:26.079 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) in 48.816ms
+2026-08-04 09:27:26.081 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:27:26.085 +03:00 [INF] HTTP POST /api/TasarimApi/login responded 401 in 61.5683 ms
+2026-08-04 09:27:26.089 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7212/api/TasarimApi/login - 401 null application/json; charset=utf-8 71.7967ms
+2026-08-04 09:27:36.553 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7212/api/TasarimApi/login - application/json 41
+2026-08-04 09:27:36.581 +03:00 [INF] CORS policy execution successful.
+2026-08-04 09:27:36.583 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:27:36.585 +03:00 [INF] Route matched with {action = "Login", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(IstikbalOdaTasarimAsistani.Controllers.LoginModel) on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:27:36.615 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:27:36.626 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@__ToLower_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`Eposta`, `u`.`KullaniciAdi`, `u`.`Role`, `u`.`SifreHash`
+FROM `Users` AS `u`
+WHERE LOWER(`u`.`KullaniciAdi`) = @__ToLower_0
+LIMIT 1
+2026-08-04 09:27:36.633 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 13.4086ms.
+2026-08-04 09:27:36.636 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 09:27:36.641 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) in 50.0852ms
+2026-08-04 09:27:36.646 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:27:36.649 +03:00 [INF] HTTP POST /api/TasarimApi/login responded 200 in 67.5890 ms
+2026-08-04 09:27:36.654 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7212/api/TasarimApi/login - 200 null application/json; charset=utf-8 100.6273ms
+2026-08-04 09:27:36.678 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/index.html - null null
+2026-08-04 09:27:36.712 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 09:27:36.713 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 09:27:36.732 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/index.html - 200 null text/html;charset=utf-8 53.6103ms
+2026-08-04 09:27:36.751 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 38.7502ms
+2026-08-04 09:27:36.805 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 92.5016ms
+2026-08-04 09:27:36.867 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/v1/swagger.json - null null
+2026-08-04 09:27:36.951 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 83.5093ms
+2026-08-04 09:28:32.252 +03:00 [INF] User profile is available. Using 'C:\Users\nisanur.guler\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-04 09:28:33.316 +03:00 [INF] Now listening on: https://localhost:7212
+2026-08-04 09:28:33.320 +03:00 [INF] Now listening on: http://localhost:5106
+2026-08-04 09:28:33.689 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-04 09:28:33.706 +03:00 [INF] Hosting environment: Development
+2026-08-04 09:28:33.715 +03:00 [INF] Content root path: C:\Users\nisanur.guler\Desktop\Proje\IstikbalOdaTasarim\IstikbalOdaTasarim
+2026-08-04 09:28:34.337 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/ - null null
+2026-08-04 09:28:35.119 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:28:35.180 +03:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:28:35.866 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:28:35.874 +03:00 [INF] Ana sayfa ziyaret edildi
+2026-08-04 09:28:35.898 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 16.7029ms.
+2026-08-04 09:28:35.925 +03:00 [INF] Executing ViewResult, running view Index.
+2026-08-04 09:28:36.528 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - null null
+2026-08-04 09:28:36.534 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/ - null null
+2026-08-04 09:28:36.545 +03:00 [INF] Executed ViewResult - view Index executed in 627.2489ms.
+2026-08-04 09:28:36.561 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:28:36.567 +03:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:28:36.570 +03:00 [INF] HTTP GET /IstikbalOdaTasarim.styles.css responded 404 in 19.1217 ms
+2026-08-04 09:28:36.575 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) in 1382.9418ms
+2026-08-04 09:28:36.583 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - 404 0 null 54.7648ms
+2026-08-04 09:28:36.586 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 09:28:36.588 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:28:36.593 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7212/IstikbalOdaTasarim.styles.css, Response status code: 404
+2026-08-04 09:28:36.612 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 09:28:36.614 +03:00 [INF] HTTP GET / responded 200 in 1981.5125 ms
+2026-08-04 09:28:36.617 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:28:36.659 +03:00 [INF] Ana sayfa ziyaret edildi
+2026-08-04 09:28:36.658 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/ - 200 null text/html; charset=utf-8 2367.1335ms
+2026-08-04 09:28:36.663 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 3.9275ms.
+2026-08-04 09:28:36.741 +03:00 [INF] Executing ViewResult, running view Index.
+2026-08-04 09:28:36.753 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 166.5581ms
+2026-08-04 09:28:36.762 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/Home/GetCartItems - null null
+2026-08-04 09:28:36.779 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 167.3721ms
+2026-08-04 09:28:36.805 +03:00 [INF] Executed ViewResult - view Index executed in 64.6641ms.
+2026-08-04 09:28:36.830 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:28:36.841 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) in 267.9602ms
+2026-08-04 09:28:36.847 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:28:36.849 +03:00 [INF] Route matched with {action = "GetCartItems", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetCartItems() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:28:36.852 +03:00 [INF] HTTP GET / responded 200 in 294.6295 ms
+2026-08-04 09:28:36.868 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/ - 200 null text/html; charset=utf-8 344.7166ms
+2026-08-04 09:28:36.894 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:28:36.904 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.JsonResult in 8.6208ms.
+2026-08-04 09:28:36.914 +03:00 [INF] Executing JsonResult, writing value of type '<>f__AnonymousType5`4[[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[<>f__AnonymousType4`5[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], IstikbalOdaTasarimAsistani, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 09:28:36.971 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani) in 112.6677ms
+2026-08-04 09:28:36.974 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:28:36.978 +03:00 [INF] HTTP GET /Home/GetCartItems responded 200 in 180.8002 ms
+2026-08-04 09:28:36.983 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/Home/GetCartItems - 200 null application/json; charset=utf-8 220.9333ms
+2026-08-04 09:28:39.005 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/Home/Login - null null
+2026-08-04 09:28:39.051 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:28:39.062 +03:00 [INF] Route matched with {action = "Login", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:28:39.088 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:28:39.093 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 0.6034ms.
+2026-08-04 09:28:39.103 +03:00 [INF] Executing ViewResult, running view Login.
+2026-08-04 09:28:39.135 +03:00 [INF] Executed ViewResult - view Login executed in 35.9686ms.
+2026-08-04 09:28:39.139 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani) in 68.8926ms
+2026-08-04 09:28:39.144 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:28:39.164 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 09:28:39.165 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 09:28:39.170 +03:00 [INF] HTTP GET /Home/Login responded 200 in 127.5055 ms
+2026-08-04 09:28:39.176 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 11.9878ms
+2026-08-04 09:28:39.192 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/Home/Login - 200 null text/html; charset=utf-8 187.7173ms
+2026-08-04 09:28:39.243 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 77.5634ms
+2026-08-04 09:28:58.442 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7212/api/TasarimApi/login - application/json 41
+2026-08-04 09:28:58.458 +03:00 [INF] CORS policy execution successful.
+2026-08-04 09:28:58.461 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:28:58.483 +03:00 [INF] Route matched with {action = "Login", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(IstikbalOdaTasarimAsistani.Controllers.LoginModel) on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:28:58.555 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:29:01.000 +03:00 [INF] Executed DbCommand (137ms) [Parameters=[@__ToLower_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`Eposta`, `u`.`KullaniciAdi`, `u`.`Role`, `u`.`SifreHash`
+FROM `Users` AS `u`
+WHERE LOWER(`u`.`KullaniciAdi`) = @__ToLower_0
+LIMIT 1
+2026-08-04 09:29:01.118 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2559.867ms.
+2026-08-04 09:29:01.133 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 09:29:01.144 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) in 2655.9315ms
+2026-08-04 09:29:01.147 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:29:01.150 +03:00 [INF] HTTP POST /api/TasarimApi/login responded 200 in 2697.8635 ms
+2026-08-04 09:29:01.170 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7212/api/TasarimApi/login - 200 null application/json; charset=utf-8 2728.6546ms
+2026-08-04 09:29:01.178 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/index.html - null null
+2026-08-04 09:29:01.370 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 09:29:01.371 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/index.html - 200 null text/html;charset=utf-8 192.561ms
+2026-08-04 09:29:01.370 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 09:29:01.379 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 8.7461ms
+2026-08-04 09:29:01.400 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 29.738ms
+2026-08-04 09:29:01.465 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/v1/swagger.json - null null
+2026-08-04 09:29:01.572 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 107.86ms
+2026-08-04 09:29:16.677 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - null null
+2026-08-04 09:29:16.707 +03:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|User)
+2026-08-04 09:29:16.723 +03:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-08-04 09:29:16.726 +03:00 [INF] HTTP GET /api/TasarimApi/mobilyalar responded 401 in 39.3382 ms
+2026-08-04 09:29:16.736 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - 401 0 null 58.9122ms
+2026-08-04 09:30:16.317 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - null null
+2026-08-04 09:30:16.349 +03:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|User)
+2026-08-04 09:30:16.352 +03:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-08-04 09:30:16.355 +03:00 [INF] HTTP GET /api/TasarimApi/mobilyalar responded 401 in 16.6156 ms
+2026-08-04 09:30:16.361 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - 401 0 null 43.7159ms
+2026-08-04 09:30:32.180 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - null null
+2026-08-04 09:30:32.201 +03:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|User)
+2026-08-04 09:30:32.202 +03:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-08-04 09:30:32.204 +03:00 [INF] HTTP GET /api/TasarimApi/mobilyalar responded 401 in 5.7648 ms
+2026-08-04 09:30:32.206 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - 401 0 null 25.8675ms
+2026-08-04 09:31:31.662 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - null null
+2026-08-04 09:31:31.673 +03:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|User)
+2026-08-04 09:31:31.675 +03:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-08-04 09:31:31.678 +03:00 [INF] HTTP GET /api/TasarimApi/mobilyalar responded 401 in 5.4763 ms
+2026-08-04 09:31:31.682 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - 401 0 null 20.4445ms
+2026-08-04 09:31:37.002 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - null null
+2026-08-04 09:31:37.018 +03:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|User)
+2026-08-04 09:31:37.021 +03:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-08-04 09:31:37.023 +03:00 [INF] HTTP GET /api/TasarimApi/mobilyalar responded 401 in 9.8099 ms
+2026-08-04 09:31:37.028 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - 401 0 null 26.4588ms
+2026-08-04 09:32:02.497 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - null null
+2026-08-04 09:32:02.559 +03:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-08-04 09:32:02.619 +03:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-08-04 09:32:02.624 +03:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-08-04 09:32:02.627 +03:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|User)
+2026-08-04 09:32:02.631 +03:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-08-04 09:32:02.634 +03:00 [INF] HTTP GET /api/TasarimApi/mobilyalar responded 401 in 103.6831 ms
+2026-08-04 09:32:02.640 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - 401 0 null 142.9216ms
+2026-08-04 09:32:33.177 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - null null
+2026-08-04 09:32:33.189 +03:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-08-04 09:32:33.192 +03:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-08-04 09:32:33.197 +03:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-08-04 09:32:33.205 +03:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|User)
+2026-08-04 09:32:33.207 +03:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-08-04 09:32:33.210 +03:00 [INF] HTTP GET /api/TasarimApi/mobilyalar responded 401 in 22.1153 ms
+2026-08-04 09:32:33.222 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - 401 0 null 45.2049ms
+2026-08-04 09:32:50.667 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 09:32:50.687 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 20.1921ms
+2026-08-04 09:32:59.997 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7212/api/TasarimApi/login - application/json 41
+2026-08-04 09:33:00.042 +03:00 [INF] CORS policy execution successful.
+2026-08-04 09:33:00.045 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:33:00.048 +03:00 [INF] Route matched with {action = "Login", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(IstikbalOdaTasarimAsistani.Controllers.LoginModel) on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:33:00.069 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:33:00.099 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[@__ToLower_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`Eposta`, `u`.`KullaniciAdi`, `u`.`Role`, `u`.`SifreHash`
+FROM `Users` AS `u`
+WHERE LOWER(`u`.`KullaniciAdi`) = @__ToLower_0
+LIMIT 1
+2026-08-04 09:33:00.113 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.UnauthorizedObjectResult in 41.083ms.
+2026-08-04 09:33:00.117 +03:00 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType8`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 09:33:00.124 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) in 71.79ms
+2026-08-04 09:33:00.127 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:33:00.129 +03:00 [INF] HTTP POST /api/TasarimApi/login responded 401 in 87.2721 ms
+2026-08-04 09:33:00.134 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7212/api/TasarimApi/login - 401 null application/json; charset=utf-8 137.8495ms
+2026-08-04 09:33:03.271 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7212/api/TasarimApi/login - application/json 41
+2026-08-04 09:33:03.279 +03:00 [INF] CORS policy execution successful.
+2026-08-04 09:33:03.282 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:33:03.286 +03:00 [INF] Route matched with {action = "Login", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(IstikbalOdaTasarimAsistani.Controllers.LoginModel) on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:33:03.309 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:33:03.493 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[@__ToLower_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`Eposta`, `u`.`KullaniciAdi`, `u`.`Role`, `u`.`SifreHash`
+FROM `Users` AS `u`
+WHERE LOWER(`u`.`KullaniciAdi`) = @__ToLower_0
+LIMIT 1
+2026-08-04 09:33:03.501 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 189.5034ms.
+2026-08-04 09:33:03.505 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 09:33:03.508 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) in 212.2978ms
+2026-08-04 09:33:03.510 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:33:03.513 +03:00 [INF] HTTP POST /api/TasarimApi/login responded 200 in 233.8497 ms
+2026-08-04 09:33:03.517 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7212/api/TasarimApi/login - 200 null application/json; charset=utf-8 246.341ms
+2026-08-04 09:33:03.541 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/index.html - null null
+2026-08-04 09:33:03.606 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/index.html - 200 null text/html;charset=utf-8 66.3995ms
+2026-08-04 09:33:03.660 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 09:33:03.660 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 09:33:03.671 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 11.3991ms
+2026-08-04 09:33:03.677 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 16.8285ms
+2026-08-04 09:33:03.735 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/v1/swagger.json - null null
+2026-08-04 09:33:03.777 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 41.9512ms
+2026-08-04 09:33:25.568 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - null null
+2026-08-04 09:33:25.574 +03:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-08-04 09:33:25.577 +03:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-08-04 09:33:25.579 +03:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-08-04 09:33:25.585 +03:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|User)
+2026-08-04 09:33:25.587 +03:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-08-04 09:33:25.590 +03:00 [INF] HTTP GET /api/TasarimApi/mobilyalar responded 401 in 15.5341 ms
+2026-08-04 09:33:25.595 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - 401 0 null 26.3965ms
+2026-08-04 09:33:30.710 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - null null
+2026-08-04 09:33:30.719 +03:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-08-04 09:33:30.729 +03:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-08-04 09:33:30.733 +03:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-08-04 09:33:30.736 +03:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|User)
+2026-08-04 09:33:30.738 +03:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-08-04 09:33:30.741 +03:00 [INF] HTTP GET /api/TasarimApi/mobilyalar responded 401 in 22.0214 ms
+2026-08-04 09:33:30.749 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - 401 0 null 38.8965ms
+2026-08-04 09:43:19.779 +03:00 [INF] User profile is available. Using 'C:\Users\nisanur.guler\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-04 09:43:20.491 +03:00 [INF] Now listening on: https://localhost:7212
+2026-08-04 09:43:20.496 +03:00 [INF] Now listening on: http://localhost:5106
+2026-08-04 09:43:20.839 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-04 09:43:20.841 +03:00 [INF] Hosting environment: Development
+2026-08-04 09:43:20.843 +03:00 [INF] Content root path: C:\Users\nisanur.guler\Desktop\Proje\IstikbalOdaTasarim\IstikbalOdaTasarim
+2026-08-04 09:43:21.812 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/ - null null
+2026-08-04 09:43:22.573 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:43:22.632 +03:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:43:24.194 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:43:24.200 +03:00 [INF] Ana sayfa ziyaret edildi
+2026-08-04 09:43:24.221 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 7.3646ms.
+2026-08-04 09:43:24.263 +03:00 [INF] Executing ViewResult, running view Index.
+2026-08-04 09:43:25.098 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/ - null null
+2026-08-04 09:43:25.106 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - null null
+2026-08-04 09:43:25.136 +03:00 [INF] Executed ViewResult - view Index executed in 886.8649ms.
+2026-08-04 09:43:25.146 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:43:25.160 +03:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:43:25.167 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) in 2529.9599ms
+2026-08-04 09:43:25.168 +03:00 [INF] HTTP GET /IstikbalOdaTasarim.styles.css responded 404 in 12.6376 ms
+2026-08-04 09:43:25.189 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:43:25.198 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - 404 0 null 102.3412ms
+2026-08-04 09:43:25.201 +03:00 [INF] HTTP GET / responded 200 in 3111.4486 ms
+2026-08-04 09:43:25.210 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7212/IstikbalOdaTasarim.styles.css, Response status code: 404
+2026-08-04 09:43:25.227 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 09:43:25.229 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:43:25.235 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/ - 200 null text/html; charset=utf-8 3493.7067ms
+2026-08-04 09:43:25.246 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 09:43:25.243 +03:00 [INF] Ana sayfa ziyaret edildi
+2026-08-04 09:43:25.261 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 17.9938ms.
+2026-08-04 09:43:25.265 +03:00 [INF] Executing ViewResult, running view Index.
+2026-08-04 09:43:25.294 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 66.9622ms
+2026-08-04 09:43:25.296 +03:00 [INF] Executed ViewResult - view Index executed in 31.3493ms.
+2026-08-04 09:43:25.316 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) in 134.4985ms
+2026-08-04 09:43:25.318 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:43:25.322 +03:00 [INF] HTTP GET / responded 200 in 179.8131 ms
+2026-08-04 09:43:25.326 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/ - 200 null text/html; charset=utf-8 227.3974ms
+2026-08-04 09:43:25.380 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/Home/GetCartItems - null null
+2026-08-04 09:43:25.383 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 136.8124ms
+2026-08-04 09:43:25.475 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:43:25.490 +03:00 [INF] Route matched with {action = "GetCartItems", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetCartItems() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:43:25.528 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:43:25.539 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.JsonResult in 8.6603ms.
+2026-08-04 09:43:25.548 +03:00 [INF] Executing JsonResult, writing value of type '<>f__AnonymousType5`4[[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[<>f__AnonymousType4`5[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], IstikbalOdaTasarimAsistani, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 09:43:25.596 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani) in 94.9708ms
+2026-08-04 09:43:25.604 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:43:25.606 +03:00 [INF] HTTP GET /Home/GetCartItems responded 200 in 157.9084 ms
+2026-08-04 09:43:25.611 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/Home/GetCartItems - 200 null application/json; charset=utf-8 231.5674ms
+2026-08-04 09:43:26.608 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/Home/Login - null null
+2026-08-04 09:43:26.638 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:43:26.643 +03:00 [INF] Route matched with {action = "Login", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:43:26.664 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:43:26.668 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 0.854ms.
+2026-08-04 09:43:26.675 +03:00 [INF] Executing ViewResult, running view Login.
+2026-08-04 09:43:26.704 +03:00 [INF] Executed ViewResult - view Login executed in 32.35ms.
+2026-08-04 09:43:26.710 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani) in 61.5514ms
+2026-08-04 09:43:26.732 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 09:43:26.732 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 09:43:26.733 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:43:26.741 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 9.3476ms
+2026-08-04 09:43:26.749 +03:00 [INF] HTTP GET /Home/Login responded 200 in 117.3930 ms
+2026-08-04 09:43:26.778 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/Home/Login - 200 null text/html; charset=utf-8 169.7327ms
+2026-08-04 09:43:26.808 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 75.5654ms
+2026-08-04 09:43:33.538 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7212/api/TasarimApi/login - application/json 41
+2026-08-04 09:43:33.552 +03:00 [INF] CORS policy execution successful.
+2026-08-04 09:43:33.555 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:43:33.576 +03:00 [INF] Route matched with {action = "Login", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(IstikbalOdaTasarimAsistani.Controllers.LoginModel) on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:43:33.649 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:43:36.306 +03:00 [INF] Executed DbCommand (131ms) [Parameters=[@__ToLower_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`Eposta`, `u`.`KullaniciAdi`, `u`.`Role`, `u`.`SifreHash`
+FROM `Users` AS `u`
+WHERE LOWER(`u`.`KullaniciAdi`) = @__ToLower_0
+LIMIT 1
+2026-08-04 09:43:36.417 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2765.1485ms.
+2026-08-04 09:43:36.432 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 09:43:36.443 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) in 2861.617ms
+2026-08-04 09:43:36.447 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:43:36.449 +03:00 [INF] HTTP POST /api/TasarimApi/login responded 200 in 2901.3640 ms
+2026-08-04 09:43:36.470 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7212/api/TasarimApi/login - 200 null application/json; charset=utf-8 2931.6651ms
+2026-08-04 09:43:36.490 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/index.html - null null
+2026-08-04 09:43:36.662 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/index.html - 200 null text/html;charset=utf-8 171.438ms
+2026-08-04 09:43:36.717 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 09:43:36.718 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 09:43:36.729 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 12.5584ms
+2026-08-04 09:43:36.747 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 29.4873ms
+2026-08-04 09:43:36.832 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/v1/swagger.json - null null
+2026-08-04 09:43:37.028 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 196.7037ms
+2026-08-04 09:43:48.742 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - null null
+2026-08-04 09:43:48.768 +03:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|User)
+2026-08-04 09:43:48.782 +03:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-08-04 09:43:48.785 +03:00 [INF] HTTP GET /api/TasarimApi/mobilyalar responded 401 in 34.8320 ms
+2026-08-04 09:43:48.792 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - 401 0 null 49.529ms
+2026-08-04 09:44:01.958 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - null null
+2026-08-04 09:44:01.994 +03:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-08-04 09:44:02.037 +03:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-08-04 09:44:02.040 +03:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|User)
+2026-08-04 09:44:02.045 +03:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-08-04 09:44:02.048 +03:00 [INF] HTTP GET /api/TasarimApi/mobilyalar responded 401 in 84.9481 ms
+2026-08-04 09:44:02.055 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - 401 0 null 96.6855ms
+2026-08-04 09:44:36.871 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7212/api/TasarimApi/login - application/json 51
+2026-08-04 09:44:36.883 +03:00 [INF] CORS policy execution successful.
+2026-08-04 09:44:36.885 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:44:36.889 +03:00 [INF] Route matched with {action = "Login", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(IstikbalOdaTasarimAsistani.Controllers.LoginModel) on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:44:36.916 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:44:36.947 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[@__ToLower_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`Eposta`, `u`.`KullaniciAdi`, `u`.`Role`, `u`.`SifreHash`
+FROM `Users` AS `u`
+WHERE LOWER(`u`.`KullaniciAdi`) = @__ToLower_0
+LIMIT 1
+2026-08-04 09:44:37.046 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 124.1382ms.
+2026-08-04 09:44:37.050 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 09:44:37.054 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) in 159.0766ms
+2026-08-04 09:44:37.057 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:44:37.060 +03:00 [INF] HTTP POST /api/TasarimApi/login responded 200 in 177.5814 ms
+2026-08-04 09:44:37.065 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7212/api/TasarimApi/login - 200 null application/json; charset=utf-8 193.5156ms
+2026-08-04 09:45:11.050 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - null null
+2026-08-04 09:45:11.148 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetFurnitures (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:45:11.158 +03:00 [INF] Route matched with {action = "GetFurnitures", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetFurnitures() on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:45:11.179 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetFurnitures (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:45:11.412 +03:00 [INF] Executed DbCommand (37ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `f`.`Id`, `f`.`Category`, `f`.`ColorHex`, `f`.`Depth`, `f`.`Height`, `f`.`ImageUrl`, `f`.`Name`, `f`.`Price`, `f`.`Width`
+FROM `Furnitures` AS `f`
+2026-08-04 09:45:11.459 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetFurnitures (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 277.2096ms.
+2026-08-04 09:45:11.464 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[IstikbalOdaTasarimAsistani.Models.Entities.Furniture, IstikbalOdaTasarimAsistani, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-08-04 09:45:11.482 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetFurnitures (IstikbalOdaTasarimAsistani) in 318.0342ms
+2026-08-04 09:45:11.484 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetFurnitures (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:45:11.485 +03:00 [INF] HTTP GET /api/TasarimApi/mobilyalar responded 200 in 424.1066 ms
+2026-08-04 09:45:11.492 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - 200 null application/json; charset=utf-8 442.3311ms
+2026-08-04 09:49:52.244 +03:00 [INF] User profile is available. Using 'C:\Users\nisanur.guler\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-04 09:49:52.899 +03:00 [INF] Now listening on: https://localhost:7212
+2026-08-04 09:49:52.902 +03:00 [INF] Now listening on: http://localhost:5106
+2026-08-04 09:49:53.444 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-04 09:49:53.447 +03:00 [INF] Hosting environment: Development
+2026-08-04 09:49:53.450 +03:00 [INF] Content root path: C:\Users\nisanur.guler\Desktop\Proje\IstikbalOdaTasarim\IstikbalOdaTasarim
+2026-08-04 09:49:54.129 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/ - null null
+2026-08-04 09:49:55.040 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:49:55.078 +03:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:49:55.688 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:49:55.698 +03:00 [INF] Ana sayfa ziyaret edildi
+2026-08-04 09:49:55.713 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 8.4188ms.
+2026-08-04 09:49:55.742 +03:00 [INF] Executing ViewResult, running view Index.
+2026-08-04 09:49:56.518 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/ - null null
+2026-08-04 09:49:56.518 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - null null
+2026-08-04 09:49:56.543 +03:00 [INF] Executed ViewResult - view Index executed in 805.4983ms.
+2026-08-04 09:49:56.543 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:49:56.552 +03:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:49:56.561 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) in 1478.3647ms
+2026-08-04 09:49:56.562 +03:00 [INF] HTTP GET /IstikbalOdaTasarim.styles.css responded 404 in 12.0265 ms
+2026-08-04 09:49:56.565 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:49:56.574 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - 404 0 null 54.2053ms
+2026-08-04 09:49:56.579 +03:00 [INF] HTTP GET / responded 200 in 1896.0726 ms
+2026-08-04 09:49:56.585 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7212/IstikbalOdaTasarim.styles.css, Response status code: 404
+2026-08-04 09:49:56.599 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:49:56.604 +03:00 [INF] Ana sayfa ziyaret edildi
+2026-08-04 09:49:56.625 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/ - 200 null text/html; charset=utf-8 2546.1309ms
+2026-08-04 09:49:56.627 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 23.1385ms.
+2026-08-04 09:49:56.633 +03:00 [INF] Executing ViewResult, running view Index.
+2026-08-04 09:49:56.655 +03:00 [INF] Executed ViewResult - view Index executed in 22.1844ms.
+2026-08-04 09:49:56.660 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) in 99.9028ms
+2026-08-04 09:49:56.664 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:49:56.667 +03:00 [INF] HTTP GET / responded 200 in 127.0015 ms
+2026-08-04 09:49:56.673 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/ - 200 null text/html; charset=utf-8 155.2586ms
+2026-08-04 09:49:56.708 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 09:49:56.708 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 09:49:56.735 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 27.2799ms
+2026-08-04 09:49:56.747 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/Home/GetCartItems - null null
+2026-08-04 09:49:56.794 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:49:56.801 +03:00 [INF] Route matched with {action = "GetCartItems", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetCartItems() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:49:56.827 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 118.7313ms
+2026-08-04 09:49:56.829 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:49:56.855 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.JsonResult in 10.1174ms.
+2026-08-04 09:49:56.880 +03:00 [INF] Executing JsonResult, writing value of type '<>f__AnonymousType5`4[[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[<>f__AnonymousType4`5[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], IstikbalOdaTasarimAsistani, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 09:49:56.924 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani) in 117.9137ms
+2026-08-04 09:49:56.930 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:49:56.932 +03:00 [INF] HTTP GET /Home/GetCartItems responded 200 in 159.7158 ms
+2026-08-04 09:49:56.937 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/Home/GetCartItems - 200 null application/json; charset=utf-8 190.4808ms
+2026-08-04 09:49:58.570 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/Home/Login - null null
+2026-08-04 09:49:58.583 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/Home/Login - null null
+2026-08-04 09:49:58.613 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:49:58.613 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:49:58.624 +03:00 [INF] Route matched with {action = "Login", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:49:58.625 +03:00 [INF] Route matched with {action = "Login", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:49:58.648 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:49:58.650 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:49:58.651 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 0.4206ms.
+2026-08-04 09:49:58.653 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 0.0488ms.
+2026-08-04 09:49:58.661 +03:00 [INF] Executing ViewResult, running view Login.
+2026-08-04 09:49:58.661 +03:00 [INF] Executing ViewResult, running view Login.
+2026-08-04 09:49:58.696 +03:00 [INF] Executed ViewResult - view Login executed in 38.5081ms.
+2026-08-04 09:49:58.697 +03:00 [INF] Executed ViewResult - view Login executed in 35.7553ms.
+2026-08-04 09:49:58.699 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani) in 69.7342ms
+2026-08-04 09:49:58.702 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani) in 67.8186ms
+2026-08-04 09:49:58.704 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:49:58.741 +03:00 [INF] HTTP GET /Home/Login responded 200 in 138.6069 ms
+2026-08-04 09:49:58.736 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 09:49:58.740 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:49:58.732 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 09:49:58.755 +03:00 [INF] HTTP GET /Home/Login responded 200 in 143.3422 ms
+2026-08-04 09:49:58.748 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/Home/Login - 200 null text/html; charset=utf-8 178.6287ms
+2026-08-04 09:49:58.765 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 32.6589ms
+2026-08-04 09:49:58.798 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/Home/Login - 200 null text/html; charset=utf-8 215.0157ms
+2026-08-04 09:49:58.825 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 89.2999ms
+2026-08-04 09:50:11.868 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7212/api/TasarimApi/login - application/json 41
+2026-08-04 09:50:11.879 +03:00 [INF] CORS policy execution successful.
+2026-08-04 09:50:11.882 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:50:11.902 +03:00 [INF] Route matched with {action = "Login", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(IstikbalOdaTasarimAsistani.Controllers.LoginModel) on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:50:11.962 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:50:12.025 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 57.7693ms.
+2026-08-04 09:50:12.039 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 09:50:12.053 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) in 145.1586ms
+2026-08-04 09:50:12.055 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:50:12.058 +03:00 [INF] HTTP POST /api/TasarimApi/login responded 200 in 183.5980 ms
+2026-08-04 09:50:12.063 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7212/api/TasarimApi/login - 200 null application/json; charset=utf-8 194.4288ms
+2026-08-04 09:50:12.081 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/index.html - null null
+2026-08-04 09:50:12.254 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/index.html - 200 null text/html;charset=utf-8 172.8152ms
+2026-08-04 09:50:12.302 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 09:50:12.302 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 09:50:12.320 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 18.6329ms
+2026-08-04 09:50:12.340 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 37.9082ms
+2026-08-04 09:50:12.447 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/v1/swagger.json - null null
+2026-08-04 09:50:12.546 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 99.3247ms
+2026-08-04 09:50:40.125 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - null null
+2026-08-04 09:50:40.189 +03:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-08-04 09:50:40.231 +03:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-08-04 09:50:40.247 +03:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin|User)
+2026-08-04 09:50:40.263 +03:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-08-04 09:50:40.267 +03:00 [INF] HTTP GET /api/TasarimApi/mobilyalar responded 401 in 116.7849 ms
+2026-08-04 09:50:40.272 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - 401 0 null 146.2529ms
+2026-08-04 09:53:18.499 +03:00 [INF] User profile is available. Using 'C:\Users\nisanur.guler\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-04 09:53:19.192 +03:00 [INF] Now listening on: https://localhost:7212
+2026-08-04 09:53:19.195 +03:00 [INF] Now listening on: http://localhost:5106
+2026-08-04 09:53:20.213 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-04 09:53:20.215 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/ - null null
+2026-08-04 09:53:20.239 +03:00 [INF] Hosting environment: Development
+2026-08-04 09:53:20.257 +03:00 [INF] Content root path: C:\Users\nisanur.guler\Desktop\Proje\IstikbalOdaTasarim\IstikbalOdaTasarim
+2026-08-04 09:53:20.986 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:53:21.049 +03:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:53:21.769 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:53:21.777 +03:00 [INF] Ana sayfa ziyaret edildi
+2026-08-04 09:53:21.797 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 9.6426ms.
+2026-08-04 09:53:21.834 +03:00 [INF] Executing ViewResult, running view Index.
+2026-08-04 09:53:22.578 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - null null
+2026-08-04 09:53:22.578 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/ - null null
+2026-08-04 09:53:22.609 +03:00 [INF] Executed ViewResult - view Index executed in 776.7689ms.
+2026-08-04 09:53:22.636 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:53:22.643 +03:00 [INF] HTTP GET /IstikbalOdaTasarim.styles.css responded 404 in 15.5675 ms
+2026-08-04 09:53:22.650 +03:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:53:22.660 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) in 1605.0236ms
+2026-08-04 09:53:22.662 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - 404 0 null 87.0579ms
+2026-08-04 09:53:22.669 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:53:22.679 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7212/IstikbalOdaTasarim.styles.css, Response status code: 404
+2026-08-04 09:53:22.687 +03:00 [INF] HTTP GET / responded 200 in 2175.2930 ms
+2026-08-04 09:53:22.702 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 09:53:22.740 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:53:22.762 +03:00 [INF] Ana sayfa ziyaret edildi
+2026-08-04 09:53:22.759 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 09:53:22.746 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/ - 200 null text/html; charset=utf-8 2595.0467ms
+2026-08-04 09:53:22.765 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 2.9405ms.
+2026-08-04 09:53:22.807 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 105.4693ms
+2026-08-04 09:53:22.822 +03:00 [INF] Executing ViewResult, running view Index.
+2026-08-04 09:53:22.840 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/Home/GetCartItems - null null
+2026-08-04 09:53:22.871 +03:00 [INF] Executed ViewResult - view Index executed in 49.7685ms.
+2026-08-04 09:53:22.879 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:53:22.881 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) in 216.3168ms
+2026-08-04 09:53:22.886 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:53:22.889 +03:00 [INF] Route matched with {action = "GetCartItems", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetCartItems() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:53:22.889 +03:00 [INF] HTTP GET / responded 200 in 262.5305 ms
+2026-08-04 09:53:22.900 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/ - 200 null text/html; charset=utf-8 321.6353ms
+2026-08-04 09:53:22.920 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:53:22.923 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 163.1679ms
+2026-08-04 09:53:22.933 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.JsonResult in 10.1133ms.
+2026-08-04 09:53:22.946 +03:00 [INF] Executing JsonResult, writing value of type '<>f__AnonymousType5`4[[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[<>f__AnonymousType4`5[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], IstikbalOdaTasarimAsistani, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 09:53:23.012 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani) in 117.6254ms
+2026-08-04 09:53:23.021 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:53:23.023 +03:00 [INF] HTTP GET /Home/GetCartItems responded 200 in 170.1603 ms
+2026-08-04 09:53:23.028 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/Home/GetCartItems - 200 null application/json; charset=utf-8 187.8548ms
+2026-08-04 09:53:25.986 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/Home/Login - null null
+2026-08-04 09:53:26.026 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:53:26.036 +03:00 [INF] Route matched with {action = "Login", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:53:26.058 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:53:26.063 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 3.0517ms.
+2026-08-04 09:53:26.072 +03:00 [INF] Executing ViewResult, running view Login.
+2026-08-04 09:53:26.100 +03:00 [INF] Executed ViewResult - view Login executed in 32.0594ms.
+2026-08-04 09:53:26.103 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani) in 61.8288ms
+2026-08-04 09:53:26.108 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:53:26.110 +03:00 [INF] HTTP GET /Home/Login responded 200 in 88.3332 ms
+2026-08-04 09:53:26.145 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 09:53:26.146 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 09:53:26.159 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/Home/Login - 200 null text/html; charset=utf-8 173.4484ms
+2026-08-04 09:53:26.165 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 22.1254ms
+2026-08-04 09:53:26.222 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 75.7242ms
+2026-08-04 09:53:33.723 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7212/api/TasarimApi/login - application/json 41
+2026-08-04 09:53:33.735 +03:00 [INF] CORS policy execution successful.
+2026-08-04 09:53:33.741 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:53:33.760 +03:00 [INF] Route matched with {action = "Login", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(IstikbalOdaTasarimAsistani.Controllers.LoginModel) on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:53:33.846 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:53:33.939 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 89.6343ms.
+2026-08-04 09:53:33.955 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 09:53:33.973 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) in 207.6416ms
+2026-08-04 09:53:33.976 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:53:33.980 +03:00 [INF] HTTP POST /api/TasarimApi/login responded 200 in 250.3597 ms
+2026-08-04 09:53:33.985 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7212/api/TasarimApi/login - 200 null application/json; charset=utf-8 262.1441ms
+2026-08-04 09:53:34.006 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/index.html - null null
+2026-08-04 09:53:34.256 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/index.html - 200 null text/html;charset=utf-8 249.9975ms
+2026-08-04 09:53:34.307 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 09:53:34.307 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 09:53:34.335 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 28.7527ms
+2026-08-04 09:53:34.428 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 120.7347ms
+2026-08-04 09:53:34.490 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/v1/swagger.json - null null
+2026-08-04 09:53:34.627 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 136.9444ms
+2026-08-04 09:54:04.449 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - null null
+2026-08-04 09:54:04.516 +03:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-08-04 09:54:04.566 +03:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-08-04 09:54:04.589 +03:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2026-08-04 09:54:04.611 +03:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-08-04 09:54:04.614 +03:00 [INF] HTTP GET /api/TasarimApi/mobilyalar responded 401 in 141.8554 ms
+2026-08-04 09:54:04.620 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - 401 0 null 171.1576ms
+2026-08-04 09:56:17.616 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7212/api/TasarimApi/login - application/json 50
+2026-08-04 09:56:17.626 +03:00 [INF] CORS policy execution successful.
+2026-08-04 09:56:17.628 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:56:17.632 +03:00 [INF] Route matched with {action = "Login", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(IstikbalOdaTasarimAsistani.Controllers.LoginModel) on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:56:17.657 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:56:17.662 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1.5845ms.
+2026-08-04 09:56:17.669 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 09:56:17.674 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) in 36.4515ms
+2026-08-04 09:56:17.677 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:56:17.680 +03:00 [INF] HTTP POST /api/TasarimApi/login responded 200 in 55.2323 ms
+2026-08-04 09:56:17.686 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7212/api/TasarimApi/login - 200 null application/json; charset=utf-8 92.532ms
+2026-08-04 09:56:43.395 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - null null
+2026-08-04 09:56:43.483 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetFurnitures (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:56:43.488 +03:00 [INF] Route matched with {action = "GetFurnitures", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetFurnitures() on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 09:56:43.505 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetFurnitures (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 09:56:45.930 +03:00 [INF] Executed DbCommand (124ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `f`.`Id`, `f`.`Category`, `f`.`ColorHex`, `f`.`Depth`, `f`.`Height`, `f`.`ImageUrl`, `f`.`Name`, `f`.`Price`, `f`.`Width`
+FROM `Furnitures` AS `f`
+2026-08-04 09:56:46.124 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetFurnitures (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2617.4306ms.
+2026-08-04 09:56:46.128 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[IstikbalOdaTasarimAsistani.Models.Entities.Furniture, IstikbalOdaTasarimAsistani, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-08-04 09:56:46.150 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetFurnitures (IstikbalOdaTasarimAsistani) in 2656.6838ms
+2026-08-04 09:56:46.154 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetFurnitures (IstikbalOdaTasarimAsistani)'
+2026-08-04 09:56:46.157 +03:00 [INF] HTTP GET /api/TasarimApi/mobilyalar responded 200 in 2754.4387 ms
+2026-08-04 09:56:46.177 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/mobilyalar - 200 null application/json; charset=utf-8 2781.6307ms
+2026-08-04 10:19:36.115 +03:00 [INF] User profile is available. Using 'C:\Users\nisanur.guler\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-04 10:19:36.783 +03:00 [INF] Now listening on: https://localhost:7212
+2026-08-04 10:19:36.785 +03:00 [INF] Now listening on: http://localhost:5106
+2026-08-04 10:19:37.110 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-04 10:19:37.113 +03:00 [INF] Hosting environment: Development
+2026-08-04 10:19:37.114 +03:00 [INF] Content root path: C:\Users\nisanur.guler\Desktop\Proje\IstikbalOdaTasarim\IstikbalOdaTasarim
+2026-08-04 10:19:37.996 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/ - null null
+2026-08-04 10:19:38.634 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:19:38.666 +03:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 10:19:40.131 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 10:19:40.142 +03:00 [INF] Ana sayfa ziyaret edildi
+2026-08-04 10:19:40.160 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 12.3666ms.
+2026-08-04 10:19:40.192 +03:00 [INF] Executing ViewResult, running view Index.
+2026-08-04 10:19:40.990 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - null null
+2026-08-04 10:19:40.992 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/ - null null
+2026-08-04 10:19:41.020 +03:00 [INF] Executed ViewResult - view Index executed in 828.2252ms.
+2026-08-04 10:19:41.024 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:19:41.033 +03:00 [INF] HTTP GET /IstikbalOdaTasarim.styles.css responded 404 in 19.5678 ms
+2026-08-04 10:19:41.038 +03:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 10:19:41.041 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) in 2361.2097ms
+2026-08-04 10:19:41.051 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - 404 0 null 60.2461ms
+2026-08-04 10:19:41.065 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:19:41.078 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7212/IstikbalOdaTasarim.styles.css, Response status code: 404
+2026-08-04 10:19:41.090 +03:00 [INF] HTTP GET / responded 200 in 2864.0581 ms
+2026-08-04 10:19:41.102 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 10:19:41.117 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 10:19:41.140 +03:00 [INF] Ana sayfa ziyaret edildi
+2026-08-04 10:19:41.141 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 1.2973ms.
+2026-08-04 10:19:41.139 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 10:19:41.144 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/ - 200 null text/html; charset=utf-8 3205.3835ms
+2026-08-04 10:19:41.148 +03:00 [INF] Executing ViewResult, running view Index.
+2026-08-04 10:19:41.239 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 137.2375ms
+2026-08-04 10:19:41.255 +03:00 [INF] Executed ViewResult - view Index executed in 107.8696ms.
+2026-08-04 10:19:41.257 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/Home/GetCartItems - null null
+2026-08-04 10:19:41.269 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) in 214.1311ms
+2026-08-04 10:19:41.281 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:19:41.284 +03:00 [INF] HTTP GET / responded 200 in 261.3653 ms
+2026-08-04 10:19:41.290 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/ - 200 null text/html; charset=utf-8 300.1528ms
+2026-08-04 10:19:41.301 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:19:41.317 +03:00 [INF] Route matched with {action = "GetCartItems", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetCartItems() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 10:19:41.317 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 178.6122ms
+2026-08-04 10:19:41.352 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 10:19:41.367 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.JsonResult in 10.5618ms.
+2026-08-04 10:19:41.375 +03:00 [INF] Executing JsonResult, writing value of type '<>f__AnonymousType5`4[[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[<>f__AnonymousType4`5[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], IstikbalOdaTasarimAsistani, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 10:19:41.418 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani) in 96.4794ms
+2026-08-04 10:19:41.421 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:19:41.425 +03:00 [INF] HTTP GET /Home/GetCartItems responded 200 in 147.4788 ms
+2026-08-04 10:19:41.429 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/Home/GetCartItems - 200 null application/json; charset=utf-8 172.0539ms
+2026-08-04 10:19:43.767 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/Home/Login - null null
+2026-08-04 10:19:43.809 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:19:43.817 +03:00 [INF] Route matched with {action = "Login", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 10:19:43.844 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 10:19:43.847 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 1.1551ms.
+2026-08-04 10:19:43.860 +03:00 [INF] Executing ViewResult, running view Login.
+2026-08-04 10:19:43.893 +03:00 [INF] Executed ViewResult - view Login executed in 41.9725ms.
+2026-08-04 10:19:43.895 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani) in 71.6354ms
+2026-08-04 10:19:43.898 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:19:43.900 +03:00 [INF] HTTP GET /Home/Login responded 200 in 98.1689 ms
+2026-08-04 10:19:43.905 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/Home/Login - 200 null text/html; charset=utf-8 137.1315ms
+2026-08-04 10:19:43.919 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 10:19:43.919 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 10:19:43.936 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 17.1856ms
+2026-08-04 10:19:43.995 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 76.1526ms
+2026-08-04 10:19:54.610 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7212/api/TasarimApi/login - application/json 41
+2026-08-04 10:19:54.636 +03:00 [INF] CORS policy execution successful.
+2026-08-04 10:19:54.639 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:19:54.663 +03:00 [INF] Route matched with {action = "Login", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(IstikbalOdaTasarimAsistani.Controllers.LoginModel) on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 10:19:54.737 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 10:19:54.797 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 57.8754ms.
+2026-08-04 10:19:54.811 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 10:19:54.821 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) in 153.5355ms
+2026-08-04 10:19:54.824 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:19:54.826 +03:00 [INF] HTTP POST /api/TasarimApi/login responded 200 in 198.2185 ms
+2026-08-04 10:19:54.831 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7212/api/TasarimApi/login - 200 null application/json; charset=utf-8 220.5145ms
+2026-08-04 10:19:54.848 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/index.html - null null
+2026-08-04 10:19:54.999 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/index.html - 200 null text/html;charset=utf-8 150.7681ms
+2026-08-04 10:19:55.053 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 10:19:55.053 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 10:19:55.073 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 19.9534ms
+2026-08-04 10:19:55.111 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 58.1722ms
+2026-08-04 10:19:55.189 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/v1/swagger.json - null null
+2026-08-04 10:19:55.302 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 113.38ms
+2026-08-04 10:21:43.790 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/istatistikler - null null
+2026-08-04 10:21:43.804 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStats (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:21:43.810 +03:00 [INF] Route matched with {action = "GetStats", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetStats() on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 10:21:43.827 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStats (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 10:21:46.414 +03:00 [INF] Executed DbCommand (82ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Furnitures` AS `f`)
+2026-08-04 10:21:46.583 +03:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Furnitures` AS `f`
+2026-08-04 10:21:46.706 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `f`.`Id`, `f`.`Category`, `f`.`ColorHex`, `f`.`Depth`, `f`.`Height`, `f`.`ImageUrl`, `f`.`Name`, `f`.`Price`, `f`.`Width`
+FROM `Furnitures` AS `f`
+ORDER BY `f`.`Price` DESC
+LIMIT 1
+2026-08-04 10:21:46.869 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT AVG(`f`.`Price`)
+FROM `Furnitures` AS `f`
+2026-08-04 10:21:46.881 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStats (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 3049.8104ms.
+2026-08-04 10:21:46.886 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType14`4[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Nullable`1[[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 10:21:46.909 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStats (IstikbalOdaTasarimAsistani) in 3094.4389ms
+2026-08-04 10:21:46.914 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStats (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:21:46.917 +03:00 [INF] HTTP GET /api/TasarimApi/istatistikler responded 200 in 3117.7044 ms
+2026-08-04 10:21:46.967 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/istatistikler - 200 null application/json; charset=utf-8 3176.7332ms
+2026-08-04 10:23:13.982 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7212/api/TasarimApi/register - application/json 73
+2026-08-04 10:23:13.991 +03:00 [INF] CORS policy execution successful.
+2026-08-04 10:23:14.064 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Register (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:23:14.069 +03:00 [INF] Route matched with {action = "Register", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register(IstikbalOdaTasarimAsistani.Controllers.RegisterRequest) on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 10:23:14.085 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Register (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 10:23:14.206 +03:00 [INF] Executed DbCommand (34ms) [Parameters=[@__ToLower_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`Eposta`, `u`.`KullaniciAdi`, `u`.`Role`, `u`.`SifreHash`
+FROM `Users` AS `u`
+WHERE LOWER(`u`.`KullaniciAdi`) = @__ToLower_0
+LIMIT 1
+2026-08-04 10:23:14.363 +03:00 [INF] Executed DbCommand (7ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `Users` (`Eposta`, `KullaniciAdi`, `Role`, `SifreHash`)
+VALUES (@p0, @p1, @p2, @p3);
+SELECT `Id`
+FROM `Users`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+2026-08-04 10:23:14.407 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Register (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 320.8662ms.
+2026-08-04 10:23:14.409 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType8`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 10:23:14.413 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Register (IstikbalOdaTasarimAsistani) in 341.6178ms
+2026-08-04 10:23:14.415 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Register (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:23:14.416 +03:00 [INF] HTTP POST /api/TasarimApi/register responded 200 in 425.3176 ms
+2026-08-04 10:23:14.419 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7212/api/TasarimApi/register - 200 null application/json; charset=utf-8 436.6151ms
+2026-08-04 10:44:26.582 +03:00 [INF] User profile is available. Using 'C:\Users\nisanur.guler\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-04 10:44:27.092 +03:00 [INF] Now listening on: https://localhost:7212
+2026-08-04 10:44:27.095 +03:00 [INF] Now listening on: http://localhost:5106
+2026-08-04 10:44:27.467 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-04 10:44:27.501 +03:00 [INF] Hosting environment: Development
+2026-08-04 10:44:27.506 +03:00 [INF] Content root path: C:\Users\nisanur.guler\Desktop\Proje\IstikbalOdaTasarim\IstikbalOdaTasarim
+2026-08-04 10:44:28.260 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/ - null null
+2026-08-04 10:44:28.916 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:44:29.013 +03:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 10:44:30.211 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 10:44:30.221 +03:00 [INF] Ana sayfa ziyaret edildi
+2026-08-04 10:44:30.236 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 11.9912ms.
+2026-08-04 10:44:30.261 +03:00 [INF] Executing ViewResult, running view Index.
+2026-08-04 10:44:31.023 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/ - null null
+2026-08-04 10:44:31.023 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - null null
+2026-08-04 10:44:31.063 +03:00 [INF] Executed ViewResult - view Index executed in 808.5474ms.
+2026-08-04 10:44:31.073 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:44:31.095 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) in 2078.1053ms
+2026-08-04 10:44:31.097 +03:00 [INF] HTTP GET /IstikbalOdaTasarim.styles.css responded 404 in 11.5968 ms
+2026-08-04 10:44:31.100 +03:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 10:44:31.109 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:44:31.114 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - 404 0 null 91.2067ms
+2026-08-04 10:44:31.145 +03:00 [INF] HTTP GET / responded 200 in 2559.7804 ms
+2026-08-04 10:44:31.150 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7212/IstikbalOdaTasarim.styles.css, Response status code: 404
+2026-08-04 10:44:31.174 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 10:44:31.176 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 10:44:31.188 +03:00 [INF] Ana sayfa ziyaret edildi
+2026-08-04 10:44:31.194 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/ - 200 null text/html; charset=utf-8 2984.0452ms
+2026-08-04 10:44:31.196 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 7.603ms.
+2026-08-04 10:44:31.210 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 34.2644ms
+2026-08-04 10:44:31.213 +03:00 [INF] Executing ViewResult, running view Index.
+2026-08-04 10:44:31.244 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 10:44:31.246 +03:00 [INF] Executed ViewResult - view Index executed in 33.549ms.
+2026-08-04 10:44:31.246 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/Home/GetCartItems - null null
+2026-08-04 10:44:31.256 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) in 138.9253ms
+2026-08-04 10:44:31.261 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:44:31.273 +03:00 [INF] HTTP GET / responded 200 in 205.1873 ms
+2026-08-04 10:44:31.279 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:44:31.279 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/ - 200 null text/html; charset=utf-8 257.024ms
+2026-08-04 10:44:31.287 +03:00 [INF] Route matched with {action = "GetCartItems", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetCartItems() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 10:44:31.313 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 10:44:31.325 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 81.7533ms
+2026-08-04 10:44:31.328 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.JsonResult in 6.1846ms.
+2026-08-04 10:44:31.343 +03:00 [INF] Executing JsonResult, writing value of type '<>f__AnonymousType5`4[[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[<>f__AnonymousType4`5[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], IstikbalOdaTasarimAsistani, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 10:44:31.369 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani) in 75.4234ms
+2026-08-04 10:44:31.373 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:44:31.375 +03:00 [INF] HTTP GET /Home/GetCartItems responded 200 in 114.2000 ms
+2026-08-04 10:44:31.377 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/Home/GetCartItems - 200 null application/json; charset=utf-8 131.0317ms
+2026-08-04 10:46:31.206 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - null null
+2026-08-04 10:46:31.250 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-08-04 10:46:31.267 +03:00 [INF] HTTP GET /IstikbalOdaTasarim.styles.css responded 404 in 2.6311 ms
+2026-08-04 10:46:31.268 +03:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 1.0628 ms
+2026-08-04 10:46:31.313 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 63.389ms
+2026-08-04 10:46:31.303 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - 404 0 null 104.5725ms
+2026-08-04 10:46:31.332 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7212/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-08-04 10:46:31.337 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7212/IstikbalOdaTasarim.styles.css, Response status code: 404
+2026-08-04 10:46:31.793 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-08-04 10:46:32.071 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-08-04 10:46:32.118 +03:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'C:\Users\nisanur.guler\Desktop\Proje\IstikbalOdaTasarim\IstikbalOdaTasarim\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-08-04 10:46:32.124 +03:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css.map responded 200 in 226.9775 ms
+2026-08-04 10:46:32.159 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 589892 text/plain 366.4556ms
+2026-08-04 10:46:32.206 +03:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'C:\Users\nisanur.guler\Desktop\Proje\IstikbalOdaTasarim\IstikbalOdaTasarim\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-08-04 10:46:32.223 +03:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js.map responded 200 in 115.0254 ms
+2026-08-04 10:46:32.227 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 332090 text/plain 155.8938ms
+2026-08-04 10:49:54.119 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/durum - null null
+2026-08-04 10:49:54.133 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:49:54.141 +03:00 [INF] Route matched with {action = "GetStatus", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetStatus() on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 10:49:54.159 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 10:49:54.161 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 0.6168ms.
+2026-08-04 10:49:54.203 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType10`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 10:49:54.236 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani) in 92.2772ms
+2026-08-04 10:49:54.238 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:49:54.239 +03:00 [INF] HTTP GET /api/TasarimApi/durum responded 200 in 109.1710 ms
+2026-08-04 10:49:54.241 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/durum - 200 null application/json; charset=utf-8 123.0949ms
+2026-08-04 10:51:17.910 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/durum - null null
+2026-08-04 10:51:17.916 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:51:17.917 +03:00 [INF] Route matched with {action = "GetStatus", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetStatus() on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 10:51:17.944 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 10:51:17.950 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 0.0166ms.
+2026-08-04 10:51:17.953 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType10`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 10:51:17.956 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani) in 36.8518ms
+2026-08-04 10:51:17.960 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani)'
+2026-08-04 10:51:17.961 +03:00 [INF] HTTP GET /api/TasarimApi/durum responded 200 in 48.2863 ms
+2026-08-04 10:51:17.964 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/durum - 200 null application/json; charset=utf-8 53.9722ms
+2026-08-04 17:08:57.498 +03:00 [INF] User profile is available. Using 'C:\Users\nisanur.guler\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-04 17:08:57.914 +03:00 [INF] Now listening on: https://localhost:7212
+2026-08-04 17:08:57.916 +03:00 [INF] Now listening on: http://localhost:5106
+2026-08-04 17:08:58.121 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-04 17:08:58.123 +03:00 [INF] Hosting environment: Development
+2026-08-04 17:08:58.124 +03:00 [INF] Content root path: C:\Users\nisanur.guler\Desktop\Proje\IstikbalOdaTasarim\IstikbalOdaTasarim
+2026-08-04 17:08:59.135 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/ - null null
+2026-08-04 17:08:59.531 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:08:59.550 +03:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 17:09:00.576 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 17:09:00.581 +03:00 [INF] Ana sayfa ziyaret edildi
+2026-08-04 17:09:00.591 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 4.4565ms.
+2026-08-04 17:09:00.604 +03:00 [INF] Executing ViewResult, running view Index.
+2026-08-04 17:09:01.078 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - null null
+2026-08-04 17:09:01.079 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/ - null null
+2026-08-04 17:09:01.098 +03:00 [INF] Executed ViewResult - view Index executed in 493.8012ms.
+2026-08-04 17:09:01.110 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 17:09:01.118 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:09:01.124 +03:00 [INF] HTTP GET /IstikbalOdaTasarim.styles.css responded 404 in 12.7692 ms
+2026-08-04 17:09:01.127 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 17:09:01.130 +03:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 17:09:01.152 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 41.594ms
+2026-08-04 17:09:01.131 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) in 1577.594ms
+2026-08-04 17:09:01.399 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 17:09:01.146 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - 404 0 null 57.9237ms
+2026-08-04 17:09:01.427 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:09:01.449 +03:00 [INF] Ana sayfa ziyaret edildi
+2026-08-04 17:09:01.455 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 327.8228ms
+2026-08-04 17:09:01.489 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7212/IstikbalOdaTasarim.styles.css, Response status code: 404
+2026-08-04 17:09:01.496 +03:00 [INF] HTTP GET / responded 200 in 2185.8788 ms
+2026-08-04 17:09:01.498 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 49.1322ms.
+2026-08-04 17:09:01.545 +03:00 [INF] Executing ViewResult, running view Index.
+2026-08-04 17:09:01.567 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/Home/GetCartItems - null null
+2026-08-04 17:09:01.570 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/ - 200 null text/html; charset=utf-8 2486.8283ms
+2026-08-04 17:09:01.610 +03:00 [INF] Executed ViewResult - view Index executed in 65.5084ms.
+2026-08-04 17:09:01.765 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) in 453.6081ms
+2026-08-04 17:09:01.768 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:09:01.768 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:09:01.775 +03:00 [INF] HTTP GET / responded 200 in 660.3736 ms
+2026-08-04 17:09:01.776 +03:00 [INF] Route matched with {action = "GetCartItems", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetCartItems() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 17:09:01.781 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/ - 200 null text/html; charset=utf-8 702.1282ms
+2026-08-04 17:09:01.812 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 17:09:01.825 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.JsonResult in 8.134ms.
+2026-08-04 17:09:01.830 +03:00 [INF] Executing JsonResult, writing value of type '<>f__AnonymousType5`4[[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[<>f__AnonymousType4`5[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], IstikbalOdaTasarimAsistani, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 17:09:01.877 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani) in 93.0093ms
+2026-08-04 17:09:01.884 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:09:01.885 +03:00 [INF] HTTP GET /Home/GetCartItems responded 200 in 134.8113 ms
+2026-08-04 17:09:01.893 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/Home/GetCartItems - 200 null application/json; charset=utf-8 326.7709ms
+2026-08-04 17:09:07.691 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/Home/Login - null null
+2026-08-04 17:09:07.722 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:09:07.726 +03:00 [INF] Route matched with {action = "Login", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 17:09:07.741 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 17:09:07.742 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 0.286ms.
+2026-08-04 17:09:07.746 +03:00 [INF] Executing ViewResult, running view Login.
+2026-08-04 17:09:07.759 +03:00 [INF] Executed ViewResult - view Login executed in 14.4474ms.
+2026-08-04 17:09:07.762 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani) in 33.4397ms
+2026-08-04 17:09:07.786 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:09:07.788 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 17:09:07.788 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 17:09:07.790 +03:00 [INF] HTTP GET /Home/Login responded 200 in 72.2303 ms
+2026-08-04 17:09:07.810 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 21.8086ms
+2026-08-04 17:09:07.871 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/Home/Login - 200 null text/html; charset=utf-8 180.497ms
+2026-08-04 17:09:07.890 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 102.0432ms
+2026-08-04 17:09:14.189 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7212/api/TasarimApi/login - application/json 41
+2026-08-04 17:09:14.199 +03:00 [INF] CORS policy execution successful.
+2026-08-04 17:09:14.202 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:09:14.219 +03:00 [INF] Route matched with {action = "Login", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(IstikbalOdaTasarimAsistani.Controllers.LoginModel) on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 17:09:14.253 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 17:09:14.286 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 31.9006ms.
+2026-08-04 17:09:14.294 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 17:09:14.299 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) in 77.8491ms
+2026-08-04 17:09:14.301 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:09:14.302 +03:00 [INF] HTTP POST /api/TasarimApi/login responded 200 in 106.6384 ms
+2026-08-04 17:09:14.304 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7212/api/TasarimApi/login - 200 null application/json; charset=utf-8 114.7455ms
+2026-08-04 17:09:14.326 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/index.html - null null
+2026-08-04 17:09:14.466 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 17:09:14.466 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 17:09:14.477 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/index.html - 200 null text/html;charset=utf-8 151.9725ms
+2026-08-04 17:09:14.492 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 25.9963ms
+2026-08-04 17:09:14.503 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 36.8184ms
+2026-08-04 17:09:14.588 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/v1/swagger.json - null null
+2026-08-04 17:09:14.698 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 109.9053ms
+2026-08-04 17:09:31.563 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/durum - null null
+2026-08-04 17:09:31.582 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:09:31.588 +03:00 [INF] Route matched with {action = "GetStatus", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetStatus() on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 17:09:31.603 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 17:09:31.605 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 0.4062ms.
+2026-08-04 17:09:31.607 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType10`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 17:09:31.616 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani) in 23.5002ms
+2026-08-04 17:09:31.620 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:09:31.621 +03:00 [INF] HTTP GET /api/TasarimApi/durum responded 200 in 49.1354 ms
+2026-08-04 17:09:31.623 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/durum - 200 null application/json; charset=utf-8 59.8015ms
+2026-08-04 17:09:55.840 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/durum - null null
+2026-08-04 17:09:55.845 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:09:55.847 +03:00 [INF] Route matched with {action = "GetStatus", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetStatus() on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 17:09:55.864 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 17:09:55.866 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 0.0102ms.
+2026-08-04 17:09:55.867 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType10`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 17:09:55.869 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani) in 19.5271ms
+2026-08-04 17:09:55.874 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:09:55.876 +03:00 [INF] HTTP GET /api/TasarimApi/durum responded 200 in 30.9240 ms
+2026-08-04 17:09:55.878 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/durum - 200 null application/json; charset=utf-8 38.0629ms
+2026-08-04 17:10:20.969 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/durum - null null
+2026-08-04 17:10:20.986 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:10:20.990 +03:00 [INF] Route matched with {action = "GetStatus", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetStatus() on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 17:10:21.005 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 17:10:21.006 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 0.0105ms.
+2026-08-04 17:10:21.008 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType10`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 17:10:21.010 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani) in 16.3847ms
+2026-08-04 17:10:21.011 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:10:21.014 +03:00 [INF] HTTP GET /api/TasarimApi/durum responded 200 in 29.8692 ms
+2026-08-04 17:10:21.017 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/durum - 200 null application/json; charset=utf-8 48.1075ms
+2026-08-04 17:10:44.821 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/durum - null null
+2026-08-04 17:10:44.829 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:10:44.834 +03:00 [INF] Route matched with {action = "GetStatus", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetStatus() on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 17:10:44.851 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 17:10:44.852 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 0.0075ms.
+2026-08-04 17:10:44.854 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType10`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 17:10:44.855 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani) in 18.0438ms
+2026-08-04 17:10:44.862 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:10:44.863 +03:00 [INF] HTTP GET /api/TasarimApi/durum responded 200 in 37.2146 ms
+2026-08-04 17:10:44.865 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/durum - 200 null application/json; charset=utf-8 44.5118ms
+2026-08-04 17:10:46.252 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/durum - null null
+2026-08-04 17:10:46.267 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:10:46.268 +03:00 [INF] Route matched with {action = "GetStatus", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetStatus() on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 17:10:46.286 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 17:10:46.288 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 0.0124ms.
+2026-08-04 17:10:46.292 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType10`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 17:10:46.295 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani) in 24.709ms
+2026-08-04 17:10:46.298 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:10:46.299 +03:00 [INF] HTTP GET /api/TasarimApi/durum responded 200 in 32.9631 ms
+2026-08-04 17:10:46.301 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/durum - 200 null application/json; charset=utf-8 49.991ms
+2026-08-04 17:15:06.482 +03:00 [INF] User profile is available. Using 'C:\Users\nisanur.guler\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-04 17:15:07.062 +03:00 [INF] Now listening on: https://localhost:7212
+2026-08-04 17:15:07.066 +03:00 [INF] Now listening on: http://localhost:5106
+2026-08-04 17:15:07.188 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-04 17:15:07.274 +03:00 [INF] Hosting environment: Development
+2026-08-04 17:15:07.306 +03:00 [INF] Content root path: C:\Users\nisanur.guler\Desktop\Proje\IstikbalOdaTasarim\IstikbalOdaTasarim
+2026-08-04 17:15:07.972 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/ - null null
+2026-08-04 17:15:08.473 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:15:08.514 +03:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 17:15:09.217 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 17:15:09.224 +03:00 [INF] Ana sayfa ziyaret edildi
+2026-08-04 17:15:09.242 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 13.0781ms.
+2026-08-04 17:15:09.331 +03:00 [INF] Executing ViewResult, running view Index.
+2026-08-04 17:15:09.803 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/ - null null
+2026-08-04 17:15:09.804 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - null null
+2026-08-04 17:15:09.817 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:15:09.817 +03:00 [INF] Executed ViewResult - view Index executed in 548.2193ms.
+2026-08-04 17:15:09.819 +03:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 17:15:09.833 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) in 1313.1186ms
+2026-08-04 17:15:09.840 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 17:15:09.839 +03:00 [INF] HTTP GET /IstikbalOdaTasarim.styles.css responded 404 in 16.7294 ms
+2026-08-04 17:15:09.843 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:15:09.851 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - 404 0 null 46.4076ms
+2026-08-04 17:15:09.851 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 17:15:09.857 +03:00 [INF] HTTP GET / responded 200 in 1684.1412 ms
+2026-08-04 17:15:09.858 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 17.7763ms
+2026-08-04 17:15:09.864 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7212/IstikbalOdaTasarim.styles.css, Response status code: 404
+2026-08-04 17:15:09.865 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 17:15:09.887 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/ - 200 null text/html; charset=utf-8 1952.0021ms
+2026-08-04 17:15:09.907 +03:00 [INF] Ana sayfa ziyaret edildi
+2026-08-04 17:15:09.924 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 16.8115ms.
+2026-08-04 17:15:09.930 +03:00 [INF] Executing ViewResult, running view Index.
+2026-08-04 17:15:09.955 +03:00 [INF] Executed ViewResult - view Index executed in 25.8602ms.
+2026-08-04 17:15:09.968 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 116.8028ms
+2026-08-04 17:15:09.969 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) in 133.7241ms
+2026-08-04 17:15:10.006 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/Home/GetCartItems - null null
+2026-08-04 17:15:10.041 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:15:10.051 +03:00 [INF] HTTP GET / responded 200 in 235.3468 ms
+2026-08-04 17:15:10.053 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/ - 200 null text/html; charset=utf-8 252.2375ms
+2026-08-04 17:15:10.057 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:15:10.070 +03:00 [INF] Route matched with {action = "GetCartItems", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetCartItems() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 17:15:10.099 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 17:15:10.108 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.JsonResult in 6.8341ms.
+2026-08-04 17:15:10.119 +03:00 [INF] Executing JsonResult, writing value of type '<>f__AnonymousType5`4[[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[<>f__AnonymousType4`5[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], IstikbalOdaTasarimAsistani, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 17:15:10.145 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani) in 70.743ms
+2026-08-04 17:15:10.147 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:15:10.149 +03:00 [INF] HTTP GET /Home/GetCartItems responded 200 in 99.6556 ms
+2026-08-04 17:15:10.152 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/Home/GetCartItems - 200 null application/json; charset=utf-8 145.9461ms
+2026-08-04 17:15:11.915 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/Home/Login - null null
+2026-08-04 17:15:11.944 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:15:11.948 +03:00 [INF] Route matched with {action = "Login", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-08-04 17:15:11.959 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 17:15:11.963 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.ViewResult in 0.3743ms.
+2026-08-04 17:15:11.966 +03:00 [INF] Executing ViewResult, running view Login.
+2026-08-04 17:15:11.981 +03:00 [INF] Executed ViewResult - view Login executed in 16.0999ms.
+2026-08-04 17:15:12.010 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 17:15:12.010 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 17:15:12.013 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani) in 62.765ms
+2026-08-04 17:15:12.027 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:15:12.018 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 8.3126ms
+2026-08-04 17:15:12.048 +03:00 [INF] HTTP GET /Home/Login responded 200 in 109.3075 ms
+2026-08-04 17:15:12.063 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/Home/Login - 200 null text/html; charset=utf-8 148.5635ms
+2026-08-04 17:15:12.077 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 66.7467ms
+2026-08-04 17:15:18.022 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7212/api/TasarimApi/login - application/json 41
+2026-08-04 17:15:18.032 +03:00 [INF] CORS policy execution successful.
+2026-08-04 17:15:18.035 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:15:18.048 +03:00 [INF] Route matched with {action = "Login", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(IstikbalOdaTasarimAsistani.Controllers.LoginModel) on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 17:15:18.090 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 17:15:18.124 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 32.3325ms.
+2026-08-04 17:15:18.132 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType9`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 17:15:18.138 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani) in 87.4189ms
+2026-08-04 17:15:18.140 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.Login (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:15:18.141 +03:00 [INF] HTTP POST /api/TasarimApi/login responded 200 in 114.3577 ms
+2026-08-04 17:15:18.143 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7212/api/TasarimApi/login - 200 null application/json; charset=utf-8 121.9258ms
+2026-08-04 17:15:18.161 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/index.html - null null
+2026-08-04 17:15:18.259 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/index.html - 200 null text/html;charset=utf-8 98.0241ms
+2026-08-04 17:15:18.309 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-04 17:15:18.310 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-08-04 17:15:18.320 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 8.2044ms
+2026-08-04 17:15:18.341 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 31.1995ms
+2026-08-04 17:15:18.408 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/swagger/v1/swagger.json - null null
+2026-08-04 17:15:18.526 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 118.245ms
+2026-08-04 17:15:34.549 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/durum - null null
+2026-08-04 17:15:34.563 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:15:34.568 +03:00 [INF] Route matched with {action = "GetStatus", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetStatus() on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 17:15:34.584 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 17:15:34.589 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1.6596ms.
+2026-08-04 17:15:34.593 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType10`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 17:15:34.597 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani) in 23.6065ms
+2026-08-04 17:15:34.599 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:15:34.600 +03:00 [INF] HTTP GET /api/TasarimApi/durum responded 200 in 43.5935 ms
+2026-08-04 17:15:34.605 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/durum - 200 null application/json; charset=utf-8 54.8347ms
+2026-08-04 17:15:52.422 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/api/TasarimApi/durum - null null
+2026-08-04 17:15:52.429 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:15:52.431 +03:00 [INF] Route matched with {action = "GetStatus", controller = "TasarimApi"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetStatus() on controller IstikbalOdaTasarimAsistani.Controllers.TasarimApiController (IstikbalOdaTasarimAsistani).
+2026-08-04 17:15:52.447 +03:00 [INF] Executing action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani) - Validation state: "Valid"
+2026-08-04 17:15:52.449 +03:00 [INF] Executed action method IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 0.0301ms.
+2026-08-04 17:15:52.450 +03:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType10`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-04 17:15:52.452 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani) in 18.1995ms
+2026-08-04 17:15:52.457 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.TasarimApiController.GetStatus (IstikbalOdaTasarimAsistani)'
+2026-08-04 17:15:52.459 +03:00 [INF] HTTP GET /api/TasarimApi/durum responded 200 in 30.7434 ms
+2026-08-04 17:15:52.461 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/api/TasarimApi/durum - 200 null application/json; charset=utf-8 39.3924ms

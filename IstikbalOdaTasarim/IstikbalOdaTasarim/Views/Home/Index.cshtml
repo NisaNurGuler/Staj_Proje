@@ -1,0 +1,894 @@
+﻿@model List<IstikbalOdaTasarimAsistani.Models.Entities.Furniture>
+
+@{
+    ViewData["Title"] = "İstikbal Oda Tasarım Asistanı";
+}
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom py-3 px-4">
+    <div class="container-fluid">
+        <a class="navbar-brand fw-bold text-warning" href="#">İSTİKBAL</a>
+        <div class="mx-auto navbar-nav">
+            <a class="nav-link active fw-bold me-3" href="#">Ana Sayfa</a>
+            <a class="nav-link text-primary fw-bold me-3" href="#">Oda Tasarımı</a>
+            <a class="nav-link" asp-controller="Home" asp-action="Cart">
+                <i class="bi bi-cart me-1"></i>Sepetim
+            </a>
+            <a href="/Home/Login" class="btn btn-primary ms-3 shadow-sm">
+                <i class="bi bi-person-lock me-1"></i>Yönetim Paneli
+            </a>
+        </div>
+    </div>
+</nav>
+
+<div class="container-fluid mt-4 px-4 bg-light" style="min-height: 90vh;">
+    <form asp-action="Index" method="post" enctype="multipart/form-data">
+        <input type="hidden" id="originalRoomImageHidden" value="@ViewBag.RoomImage" />
+        <input type="hidden" name="p1X" id="p1X" value="@(ViewBag.p1X ?? 0)">
+        <input type="hidden" name="p1Y" id="p1Y" value="@(ViewBag.p1Y ?? 0)">
+        <input type="hidden" name="p2X" id="p2X" value="@(ViewBag.p2X ?? 0)">
+        <input type="hidden" name="p2Y" id="p2Y" value="@(ViewBag.p2Y ?? 0)">
+        <input type="hidden" name="p3X" id="p3X" value="@(ViewBag.p3X ?? 0)">
+        <input type="hidden" name="p3Y" id="p3Y" value="@(ViewBag.p3Y ?? 0)">
+        <input type="hidden" name="p4X" id="p4X" value="@(ViewBag.p4X ?? 0)">
+        <input type="hidden" name="p4Y" id="p4Y" value="@(ViewBag.p4Y ?? 0)">
+
+        <div class="row">
+            <div class="col-md-8">
+
+                <div class="card shadow-sm border-0 mb-4 p-4 rounded-3">
+                    <h5 class="fw-bold text-dark mb-3">1. Mobilyanın Geleceği Alanın Ölçüleri</h5>
+                    <div class="row">
+                        <div class="col-md-4 mb-2">
+                            <label class="form-label small">Genişlik (cm):</label>
+                            <input type="number" name="width" id="width" class="form-control" value="@(ViewBag.Width ?? 0)" />
+                        </div>
+                        <div class="col-md-4 mb-2">
+                            <label class="form-label small">Yükseklik (cm):</label>
+                            <input type="number" name="height" id="height" class="form-control" value="@(ViewBag.Height ?? 0)" />
+                        </div>
+                        <div class="col-md-4 mb-2">
+                            <label class="form-label small">Derinlik (cm):</label>
+                            <input type="number" name="depth" id="depth" class="form-control" value="@(ViewBag.Depth ?? 0)" />
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm border-0 mb-4 p-4 rounded-3">
+                    <h5 class="fw-bold text-dark mb-3">2. Oda / Duvar fotoğrafı yükleme</h5>
+                    <h6 class="m-0 fw-bold small mt-2">Lütfen mobilyanızın geleceği alanın fotoğrafını tam karşıdan çekip yükleyiniz.</h6>
+                    <div class="border border-dashed p-4 text-center rounded-3 bg-white" style="cursor: pointer;" onclick="document.getElementById('roomImageInput').click();">
+                        <i class="bi bi-cloud-arrow-up text-muted fs-2"></i>
+                        <p class="m-0 fw-bold small mt-2">Fotoğraf yüklemek için tıklayın veya sürükleyip bırakın</p>
+                        <input type="file" id="roomImageInput" name="roomImage" accept="image/*" class="d-none" onchange="previewRoomImage(this)" />
+                    </div>
+                    <div id="fileNameDisplay" class="text-success small fw-bold mt-2 text-center">
+                        @(ViewBag.RoomImage != null ? "Fotoğraf başarıyla analiz edildi." : "")
+                    </div>
+                    <div id="localImagePreviewContainer" class="mt-3 d-none text-center">
+                        <p class="small fw-bold text-success mb-1">Seçilen Oda Fotoğrafı:</p>
+                        <img id="localImagePreview" src="#" class="img-fluid rounded border shadow-sm" style="max-height: 200px; object-fit: contain;" />
+                    </div>
+                </div>
+
+                <div class="card shadow-sm border-0 mb-4 p-4 rounded-3">
+                    <h5 class="fw-bold text-dark mb-3">3. Kategori Seçiniz.</h5>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <select name="category" class="form-select" onchange="filterFurnitures()">
+                                <option value="Tümü">Tümü / Kategori seçiniz...</option>
+                                <option value="Köşe Koltuk Takımı">Köşe Koltuk Takımı</option>
+                                <option value="TV Ünitesi">TV Ünitesi</option>
+                                <option value="Orta Sehpa">Orta Sehpa</option>
+                                <option value="Koltuk Takımı">Koltuk Takımı</option>
+                                <option value="Kitaplık">Kitaplık</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm border-0 mb-4 p-4 rounded-3 bg-white">
+                    <h6 class="fw-bold text-dark mb-3">4. Bütçeniz</h6>
+                    <div class="input-group">
+                        <input type="number" id="budget" name="budget" oninput="loadCart()" class="form-control" placeholder="Maks Bütçe" value="@ViewBag.Budget" />
+                        <span class="input-group-text">TL</span>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <button type="submit" class="btn btn-warning fw-bold w-100 py-2.5 shadow-sm text-dark rounded-3" style="background-color: #ffc107; border: none;">
+                        <i class="bi bi-cpu-fill me-2"></i> Önizleme / Yerleştir (Analiz Et)
+                    </button>
+                </div>
+
+                <div class="card shadow-sm border-0 mb-4 p-4 rounded-3">
+                    <h5 class="fw-bold text-dark mb-3">5. Seçilen Kriterlere Göre Uygun Modeller</h5>
+                    <div class="row" id="furnitureListContainer">
+                        @if (Model != null && Model.Any())
+                        {
+                            @foreach (var furniture in Model)
+                            {
+                                <div class="col-md-3 mb-3">
+                                    <div class="card h-100 border-0 shadow-sm text-center p-2">
+                                        <img src="@furniture.ImageUrl" class="card-img-top rounded" alt="@furniture.Name" style="height: 120px; object-fit: cover;" onerror="this.src='https://placehold.co/200x120?text=Istikbal'">
+                                        <div class="card-body p-2">
+                                            <h6 class="fw-bold small m-0 text-truncate">@furniture.Name</h6>
+                                            <p class="text-danger fw-bold small my-2">@string.Format("{0:C0}", furniture.Price)</p>
+                                            <button type="button" class="btn btn-sm btn-dark w-100 text-warning" onclick="selectFurniture('@furniture.Id', '@furniture.ImageUrl', '@furniture.Name', '@furniture.Price', '@furniture.ColorHex','@furniture.Width','@furniture.Height','@furniture.Depth')">Seç / Yerleştir</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                        }
+                        else
+                        {
+                            <div class="col-12 text-center text-muted py-3">
+                                <p class="small m-0">Kriterleri doldurup yukarıdaki "Önizleme / Yerleştir" butonuna basarak eşleşen İstikbal modellerini listeleyebilirsiniz.</p>
+                            </div>
+                        }
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card shadow-sm border-0 mb-4 p-4 rounded-3 bg-white">
+                    <h6 class="fw-bold text-dark mb-3">Danışman Notu:</h6>
+                    <ul class="small text-muted ps-3">
+                        <li class="mb-2">Seçilen eşya — <span id="noteName">...</span>'dir.</li>
+                        <li class="mb-2">Ölçü Analizi: <span id="noteSizeDisplay">—</span></li>
+                        <li>Renk Uyumu: <span id="noteColor" class="fw-bold text-primary">— %</span></li>
+                    </ul>
+                </div>
+
+                <div class="card shadow-sm border-0 mb-4 p-4 rounded-3 bg-white">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h6 class="fw-bold text-dark mb-0">Oda Tasarım Stüdyosu:</h6>
+                        <div>
+                            <button type="button" id="btnClearDesign" class="btn btn-sm btn-outline-danger me-1" onclick="clearDesign()">
+                                <i class="bi bi-trash3 me-1"></i> Tasarımı Temizle
+                            </button>
+                        </div>
+                        <button type="button" id="btnExportPdf" class="btn btn-sm btn-outline-success me-1" onclick="exportDesignToPdf()">
+                            <i class="bi bi-file-earmark-pdf me-1"></i>PDF İndir
+                        </button>
+                        <button type="button" id="btnTogglePoints" class="btn btn-sm btn-outline-secondary" style="display: none;" onclick="showPerspectivePoints()">
+                            <i class="bi bi-pencil-square me-1"></i> Alanı Yeniden Düzenle
+                        </button>
+                    </div>
+
+                    <div id="previewCanvas" style="position: relative; border: 2px solid #ddd; border-radius: 12px; background-color: #f8f9fa; display: inline-block; max-width: 100%;">
+
+                        @if (ViewBag.RoomImage != null)
+                        {
+                            <img id="roomBackground" src="@ViewBag.RoomImage" class="img-fluid" style="display: block; position: relative; z-index: 10; max-height: 70vh; object-fit: contain;" />
+
+                            @if (ViewBag.OpenCvImage != null)
+                            {
+                                <img id="opencvBackground" src="@ViewBag.OpenCvImage" class="img-fluid d-none" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; z-index: 20;" />
+                            }
+
+                            <svg style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 30; pointer-events: none;">
+                                <polygon id="perspectivePoly" points="" style="fill:rgba(255,193,7,0.2); stroke:#ffc107; stroke-width:3;" />
+                            </svg>
+
+                            <div class="perspective-dot" id="dot1" style="position: absolute; top: 20%; left: 20%; width: 20px; height: 20px; background: #ffc107; border: 2px solid #fff; border-radius: 50%; cursor: move; z-index: 1000; box-shadow: 0 0 8px rgba(0,0,0,0.8);"></div>
+                            <div class="perspective-dot" id="dot2" style="position: absolute; top: 20%; left: 80%; width: 20px; height: 20px; background: #ffc107; border: 2px solid #fff; border-radius: 50%; cursor: move; z-index: 1000; box-shadow: 0 0 8px rgba(0,0,0,0.8);"></div>
+                            <div class="perspective-dot" id="dot3" style="position: absolute; top: 80%; left: 80%; width: 20px; height: 20px; background: #ffc107; border: 2px solid #fff; border-radius: 50%; cursor: move; z-index: 1000; box-shadow: 0 0 8px rgba(0,0,0,0.8);"></div>
+                            <div class="perspective-dot" id="dot4" style="position: absolute; top: 80%; left: 20%; width: 20px; height: 20px; background: #ffc107; border: 2px solid #fff; border-radius: 50%; cursor: move; z-index: 1000; box-shadow: 0 0 8px rgba(0,0,0,0.8);"></div>
+                        }
+                        else
+                        {
+                            <div id="canvasPlaceholder" class="text-center p-5 text-muted" style="position: relative; z-index: 10; padding-top: 100px !important;">
+                                <i class="bi bi-palette fs-1 mb-2"></i>
+                                <p class="small">Sol taraftan odanızın fotoğrafını yükleyip filtreleri seçtikten sonra <b>"Önizleme / Yerleştir"</b> butonuna basarak tasarımı başlatın.</p>
+                            </div>
+                        }
+
+                        <img id="furnitureOverlay" src="" style="position: absolute !important; top: 30%; left: 30%; width: 150px; height: auto; z-index: 999 !important; display: none; cursor: move;" />
+                    </div>
+                </div>
+
+                <!-- Ürünü Sepete Ekle Kartı -->
+                <div class="card shadow-sm border-0 p-4 rounded-3 bg-white mb-4">
+                    <h6 class="fw-bold text-dark mb-3">Seçilen Ürünü Sepete Ekle</h6>
+                    <p class="small text-muted m-0">Seçili Ürün Fiyatı:</p>
+                    <h3 class="fw-bold mb-3" id="totalPriceDisplay">0,00 TL</h3>
+                    <button type="button" id="btnAddToCart" onclick="addToCart()" class="btn p-3 w-100 fw-bold" style="background-color: #666666; color: white;">
+                        <i class="bi bi-cart3 me-2"></i> Sepete Ekle
+                    </button>
+                </div>
+
+                <div class="card shadow-sm border-0 p-4 rounded-3 bg-white">
+                    <div class="d-flex justify-content-between align-items-center mb-3 border-bottom pb-2">
+                        <h6 class="fw-bold text-dark m-0"><i class="bi bi-bag-check-fill text-warning me-2"></i>Sepetim</h6>
+                        <span class="badge bg-secondary rounded-pill" id="cartBadgeCount">0 Ürün</span>
+                    </div>
+
+                    <div id="cartItemsContainer" style="max-height: 250px; overflow-y: auto;">
+                        <div class="text-center text-muted py-3" id="emptyCartMessage">
+                            <i class="bi bi-cart-x fs-3"></i>
+                            <p class="small m-0 mt-1">Sepetiniz henüz boş.</p>
+                        </div>
+                    </div>
+
+                    <!-- Toplam Sepet Tutarı ve Kalan Bütçe -->
+                    <div class="border-top pt-3 mt-2">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="fw-bold text-muted small">Toplam Tutar:</span>
+                            <h5 class="fw-bold text-dark m-0" id="cartTotalSum">0,00 TL</h5>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="fw-bold text-muted small">Kalan Bütçe:</span>
+                            <h4 class="fw-bold text-success m-0" id="remainingBudget">0,00 TL</h4>
+                        </div>
+
+                        <div class="progress" style="height: 8px;">
+                            <div id="budgetProgressBar" class="progress-bar bg-success" role="progressbar" style="width: 0%" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                        <small class="text-muted d-block mt-1 text-end" id="budgetStatusText" style="font-size: 11px;">Bütçe tanımlanmadı</small>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    <!-- SignalR JS Kütüphanesi -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/6.0.1/signalr.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <script>
+        // --- SignalR Bağlantı Kurulumu ---
+        const connection = new signalR.HubConnectionBuilder()
+            .withUrl("/notificationHub")
+            .build();
+
+        connection.on("ReceiveNotification", function (message) {
+            alert("CANLI BİLDİRİM: " + message);
+        });
+
+        connection.start()
+            .then(() => console.log("SignalR Bağlantısı Başarılı!"))
+            .catch(err => console.error("SignalR Bağlantı Hatası:", err));
+
+
+        // --- Sayfa İçi Değişkenler ve Mevcut JavaScript Kodları ---
+        let rotationX = 0;
+        let rotationY = 0;
+        let currentScale = 1;
+        let detectedRoomColor = "@ViewBag.DetectedColor" || "#E5E5E5";
+        let isOpenCvMode = false;
+        let isDragging = false;
+        let selectedFurnitureId = null;
+
+        document.addEventListener("DOMContentLoaded", function () {
+            loadCart();
+
+            const img = document.getElementById('roomBackground');
+            if (img) {
+                if (img.complete) {
+                    setTimeout(updatePerspectiveLines, 200);
+                } else {
+                    img.onload = function () {
+                        setTimeout(updatePerspectiveLines, 200);
+                    };
+                }
+                window.addEventListener('resize', updatePerspectiveLines);
+            }
+        });
+
+        function rotateFurniture(axis, degree) {
+            const overlay = document.getElementById('furnitureOverlay');
+            if (!overlay || overlay.style.display === 'none') return;
+
+            if (axis === 'X') rotationX += degree;
+            if (axis === 'Y') rotationY += degree;
+
+            overlay.style.transform = `perspective(800px) rotateX(${rotationX}deg) rotateY(${rotationY}deg) scale(${currentScale})`;
+        }
+
+        const previewCanvas = document.getElementById('previewCanvas');
+        if (previewCanvas) {
+            previewCanvas.onwheel = function (e) {
+                const overlay = document.getElementById('furnitureOverlay');
+                if (!overlay || overlay.style.display === 'none') return;
+
+                e.preventDefault();
+
+                if (e.deltaY < 0) {
+                    currentScale += 0.05;
+                } else {
+                    currentScale -= 0.05;
+                }
+
+                if (currentScale < 0.3) currentScale = 0.3;
+                if (currentScale > 2) currentScale = 2;
+
+                overlay.style.transform = `perspective(800px) rotateX(${rotationX}deg) rotateY(${rotationY}deg) scale(${currentScale})`;
+            };
+        }
+
+        function selectFurniture(id, imgUrl, name, price, colorHex, fWidth, fHeight, fDepth) {
+            selectedFurnitureId = id;
+            console.log("Seçilen Mobilya: ", name);
+            const overlay = document.getElementById('furnitureOverlay');
+            const placeholder = document.getElementById('canvasPlaceholder');
+
+            if (!overlay) {
+                alert("Hata: 'furnitureOverlay' bulunamadı!");
+                return;
+            }
+
+            if (placeholder) {
+                placeholder.style.display = "none";
+            }
+
+            document.getElementById('noteName').innerText = name;
+
+            let cleanWidth = parseInt(fWidth, 10) || 0;
+            let cleanHeight = parseInt(fHeight, 10) || 0;
+            let cleanDepth = parseInt(fDepth, 10) || 0;
+
+            let roomWidth = parseInt(document.getElementsByName('width')[0].value, 10) || 400;
+            let roomDepth = parseInt(document.getElementsByName('depth')[0].value, 10) || 270;
+
+            let sizeNote = cleanWidth + "x" + cleanDepth + "x" + cleanHeight + " cm. ";
+            if (cleanWidth <= roomWidth && cleanDepth <= roomDepth) {
+                sizeNote += "Belirttiğiniz alana tam sığar.";
+            } else {
+                sizeNote += "Dikkat: Alanı aşıyor!";
+            }
+            document.getElementById('noteSizeDisplay').innerText = sizeNote;
+
+            let matchPercentage = calculateColorMatch(detectedRoomColor, colorHex);
+            const noteColorElement = document.getElementById('noteColor');
+            noteColorElement.innerText = "%" + matchPercentage + " Uyumlu";
+
+            if (matchPercentage >= 70) {
+                noteColorElement.className = "fw-bold text-success";
+            } else {
+                noteColorElement.className = "fw-bold text-warning";
+            }
+
+            let formattedPrice = parseFloat(price);
+            document.getElementById('totalPriceDisplay').innerText = formattedPrice.toLocaleString('tr-TR') + ",00 TL";
+
+            overlay.src = imgUrl;
+            overlay.style.display = "block";
+            overlay.style.position = "absolute";
+            overlay.style.zIndex = "9999";
+            overlay.style.height = "auto";
+
+            const d1 = document.getElementById("dot1");
+            const d2 = document.getElementById("dot2");
+            const d3 = document.getElementById("dot3");
+            const d4 = document.getElementById("dot4");
+
+            if (d1 && d2 && d3 && d4) {
+                const centerX = (d1.offsetLeft + d2.offsetLeft + d3.offsetLeft + d4.offsetLeft) / 4;
+                const centerY = (d1.offsetTop + d2.offsetTop + d3.offsetTop + d4.offsetTop) / 4;
+                const floorWidth = Math.abs(d2.offsetLeft - d1.offsetLeft);
+
+                overlay.style.width = (floorWidth * 0.45) + "px";
+                overlay.style.left = (centerX - floorWidth * 0.22) + "px";
+                overlay.style.top = (centerY - overlay.offsetHeight * 0.65) + "px";
+            }
+
+            rotationX = 0;
+            rotationY = 0;
+            currentScale = 1;
+            overlay.style.transform = "perspective(800px) rotateX(0deg) rotateY(0deg) scale(1)";
+
+            fetch('/Home/PlaceFurniture', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    roomImage: document.getElementById("roomBackground") ? document.getElementById("roomBackground").getAttribute("src") : "",
+                    imageUrl: imgUrl,
+                    RoomWidth: parseInt(document.getElementsByName("width")[0].value) || 0,
+                    RoomDepth: parseInt(document.getElementsByName("depth")[0].value) || 0,
+                    FurnitureWidth: parseInt(fWidth) || 0,
+                    FurnitureDepth: parseInt(fDepth) || 0,
+                    p1X: parseInt(document.getElementById("p1X").value) || 0,
+                    p1Y: parseInt(document.getElementById("p1Y").value) || 0,
+                    p2X: parseInt(document.getElementById("p2X").value) || 0,
+                    p2Y: parseInt(document.getElementById("p2Y").value) || 0,
+                    p3X: parseInt(document.getElementById("p3X").value) || 0,
+                    p3Y: parseInt(document.getElementById("p3Y").value) || 0,
+                    p4X: parseInt(document.getElementById("p4X").value) || 0,
+                    p4Y: parseInt(document.getElementById("p4Y").value) || 0
+                })
+            })
+            .then(r => r.json())
+            .then(data => {
+                if (data.success && document.getElementById("roomBackground")) {
+                    document.getElementById("roomBackground").src = data.image;
+                    document.getElementById("furnitureOverlay").style.display = "none";
+                }
+
+                document.querySelectorAll('.perspective-dot').forEach(dot => {
+                    dot.style.display = 'none';
+                });
+
+                const poly = document.getElementById('perspectivePoly');
+                if (poly) {
+                    poly.style.display = 'none';
+                }
+
+                const btnPoints = document.getElementById('btnTogglePoints');
+                if (btnPoints) {
+                    btnPoints.style.display = 'inline-block';
+                }
+            })
+            .catch(err => console.error("Fetch Hatası: ", err));
+        }
+
+        function filterFurnitures() {
+            const category = document.querySelector('select[name="category"]').value;
+            const width = document.querySelector('input[name="width"]').value || 0;
+            const height = document.querySelector('input[name="height"]').value || 0;
+            const depth = document.querySelector('input[name="depth"]').value || 0;
+            const budget = document.getElementById('budget').value || 0;
+
+            const roomImage = document.getElementById("roomBackground") ? document.getElementById("roomBackground").getAttribute("src") : "";
+
+            const listContainer = document.getElementById('furnitureListContainer');
+            if (listContainer) {
+                listContainer.innerHTML = `
+                <div class="col-12 text-center py-4">
+                    <div class="spinner-border text-warning" role="status"></div>
+                    <p class="small text-muted mt-2">Kategori güncelleniyor...</p>
+                </div>`;
+            }
+
+            fetch(`/Home/GetFilteredFurnitures?category=${encodeURIComponent(category)}&width=${width}&height=${height}&depth=${depth}&budget=${budget}&roomImage=${encodeURIComponent(roomImage)}`)
+                .then(response => response.json())
+                .then(data => {
+                    if (!listContainer) return;
+                    listContainer.innerHTML = '';
+
+                    if (data && data.length > 0) {
+                        data.forEach(furniture => {
+                            const formattedPrice = furniture.price.toLocaleString('tr-TR', { minimumFractionDigits: 0 }) + " TL";
+
+                            const cardHtml = `
+                            <div class="col-md-3 mb-3">
+                                <div class="card h-100 border-0 shadow-sm text-center p-2">
+                                    <img src="${furniture.imageUrl}" class="card-img-top rounded" alt="${furniture.name}" style="height: 120px; object-fit: cover;" onerror="this.src='https://placehold.co/200x120?text=Istikbal'">
+                                    <div class="card-body p-2">
+                                        <h6 class="fw-bold small m-0 text-truncate">${furniture.name}</h6>
+                                        <p class="text-danger fw-bold small my-2">${formattedPrice}</p>
+                                        <button type="button" class="btn btn-sm btn-dark w-100 text-warning" onclick="selectFurniture('${furniture.id}', '${furniture.imageUrl}', '${furniture.name}', '${furniture.price}', '${furniture.colorHex}','${furniture.width}','${furniture.height}','${furniture.depth}')">Seç / Yerleştir</button>
+                                    </div>
+                                </div>
+                            </div>`;
+                            listContainer.insertAdjacentHTML('beforeend', cardHtml);
+                        });
+                    } else {
+                        listContainer.innerHTML = `
+                        <div class="col-12 text-center text-muted py-3">
+                            <p class="small m-0">Bu kategoride uygun İstikbal modeli bulunamadı.</p>
+                        </div>`;
+                    }
+                })
+                .catch(error => {
+                    console.error("Filtreleme hatası:", error);
+                    if (listContainer) {
+                        listContainer.innerHTML = '<div class="col-12 text-center text-danger small">Modeller yüklenirken bir hata oluştu.</div>';
+                    }
+                });
+        }
+
+        function addToCart() {
+            if (!selectedFurnitureId) {
+                alert("Lütfen önce odanıza yerleştirmek için bir mobilya seçin.");
+                return;
+            }
+            const btn = document.getElementById("btnAddToCart");
+            btn.disabled = true;
+            btn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span> Ekleniyor...';
+
+            fetch('/Home/AddToCart', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ furnitureId: parseInt(selectedFurnitureId, 10) })
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    alert("Ürün başarıyla sepetinize eklendi. Toplam Ürün: " + data.cartCount);
+                    loadCart();
+                } else {
+                    alert("Sepete eklenirken bir hata oluştu: " + data.message);
+                }
+            })
+            .catch(error => {
+                console.error("Sepet hatası: ", error);
+                alert("Sistemsel bir hata oluştu.");
+            })
+            .finally(() => {
+                btn.disabled = false;
+                btn.innerHTML = '<i class="bi bi-cart3 me-2"></i> Sepete Ekle';
+            });
+        }
+
+        function showPerspectivePoints() {
+            document.querySelectorAll('.perspective-dot').forEach(dot => {
+                dot.style.display = 'block';
+            });
+
+            const poly = document.getElementById('perspectivePoly');
+            if (poly) poly.style.display = 'block';
+
+            const btnPoints = document.getElementById('btnTogglePoints');
+            if (btnPoints) btnPoints.style.display = 'none';
+
+            updatePerspectiveLines();
+        }
+
+        function calculateColorMatch(hex1, hex2) {
+            try {
+                if (!hex1 || !hex2) return 75;
+
+                let r1 = parseInt(hex1.substring(1, 3), 16);
+                let g1 = parseInt(hex1.substring(3, 5), 16);
+                let b1 = parseInt(hex1.substring(5, 7), 16);
+
+                let r2 = parseInt(hex2.substring(1, 3), 16);
+                let g2 = parseInt(hex2.substring(3, 5), 16);
+                let b2 = parseInt(hex2.substring(5, 7), 16);
+
+                let distance = Math.sqrt(Math.pow(r1 - r2, 2) + Math.pow(g1 - g2, 2) + Math.pow(b1 - b2, 2));
+                let match = Math.round(100 - (distance / 441.67) * 100);
+
+                return match < 45 ? 55 : match;
+            } catch {
+                return 80;
+            }
+        }
+
+        const overlayImg = document.getElementById('furnitureOverlay');
+        const canvas = document.getElementById('previewCanvas');
+
+        if (overlayImg && canvas) {
+            overlayImg.onmousedown = function (e) {
+                isDragging = true;
+                let shiftX = e.clientX - overlayImg.getBoundingClientRect().left;
+                let shiftY = e.clientY - overlayImg.getBoundingClientRect().top;
+
+                function moveAt(clientX, clientY) {
+                    let rect = canvas.getBoundingClientRect();
+                    let x = clientX - rect.left - shiftX;
+                    let y = clientY - rect.top - shiftY;
+
+                    if (x < 0) x = 0;
+                    if (y < 0) y = 0;
+                    if (x > rect.width - overlayImg.offsetWidth) x = rect.width - overlayImg.offsetWidth;
+                    if (y > rect.height - overlayImg.offsetHeight) y = rect.height - overlayImg.offsetHeight;
+
+                    overlayImg.style.left = x + 'px';
+                    overlayImg.style.top = y + 'px';
+                }
+
+                function onMouseMove(e) {
+                    if (isDragging) moveAt(e.clientX, e.clientY);
+                }
+
+                document.addEventListener('mousemove', onMouseMove);
+
+                document.onmouseup = function () {
+                    isDragging = false;
+                    document.removeEventListener('mousemove', onMouseMove);
+                    document.onmouseup = null;
+                };
+            };
+            overlayImg.ondragstart = function () { return false; };
+        }
+
+        function previewRoomImage(input) {
+            if (input.files && input.files[0]) {
+                let reader = new FileReader();
+                reader.onload = function (e) {
+                    const previewContainer = document.getElementById('localImagePreviewContainer');
+                    const previewImg = document.getElementById('localImagePreview');
+
+                    previewImg.src = e.target.result;
+                    previewContainer.classList.remove('d-none');
+                }
+                reader.readAsDataURL(input.files[0]);
+            }
+        }
+
+        function updatePerspectiveLines() {
+            const img = document.getElementById('roomBackground');
+            const poly = document.getElementById('perspectivePoly');
+
+            const d1 = document.getElementById('dot1');
+            const d2 = document.getElementById('dot2');
+            const d3 = document.getElementById('dot3');
+            const d4 = document.getElementById('dot4');
+
+            if (!img || !poly || !d1 || !d2 || !d3 || !d4) return;
+
+            const displayWidth = img.clientWidth;
+            const displayHeight = img.clientHeight;
+
+            if (displayWidth === 0 || displayHeight === 0) return;
+
+            const naturalWidth = img.naturalWidth || displayWidth;
+            const naturalHeight = img.naturalHeight || displayHeight;
+
+            const scaleX = naturalWidth / displayWidth;
+            const scaleY = naturalHeight / displayHeight;
+
+            const radius = 10;
+
+            const x1 = d1.offsetLeft + radius; const y1 = d1.offsetTop + radius;
+            const x2 = d2.offsetLeft + radius; const y2 = d2.offsetTop + radius;
+            const x3 = d3.offsetLeft + radius; const y3 = d3.offsetTop + radius;
+            const x4 = d4.offsetLeft + radius; const y4 = d4.offsetTop + radius;
+
+            if (isNaN(x1) || isNaN(y1) || isNaN(x2) || isNaN(y2)) return;
+
+            poly.setAttribute('points', `${x1},${y1} ${x2},${y2} ${x3},${y3} ${x4},${y4}`);
+
+            document.getElementById('p1X').value = Math.round(x1 * scaleX);
+            document.getElementById('p1Y').value = Math.round(y1 * scaleY);
+            document.getElementById('p2X').value = Math.round(x2 * scaleX);
+            document.getElementById('p2Y').value = Math.round(y2 * scaleY);
+            document.getElementById('p3X').value = Math.round(x3 * scaleX);
+            document.getElementById('p3Y').value = Math.round(y3 * scaleY);
+            document.getElementById('p4X').value = Math.round(x4 * scaleX);
+            document.getElementById('p4Y').value = Math.round(y4 * scaleY);
+        }
+
+        function loadCart() {
+            fetch('/Home/GetCartItems')
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        const container = document.getElementById('cartItemsContainer');
+                        const badge = document.getElementById('cartBadgeCount');
+                        const totalSum = document.getElementById('cartTotalSum');
+                        const remainingBudgetElement = document.getElementById('remainingBudget');
+                        const progressBar = document.getElementById('budgetProgressBar');
+                        const statusText = document.getElementById('budgetStatusText');
+
+                        container.innerHTML = '';
+
+                        const budgetInput = document.getElementById('budget');
+                        let userBudget = 0;
+
+                        if (budgetInput && budgetInput.value) {
+                            userBudget = parseFloat(budgetInput.value);
+                        }
+
+                        if (isNaN(userBudget) || userBudget <= 0) {
+                            userBudget = 50000;
+                        }
+
+                        if (data.items.length === 0) {
+                            if (container) {
+                                container.innerHTML = `
+                                <div class="text-center text-muted py-3" id="emptyCartMessage">
+                                    <i class="bi bi-cart-x fs-3"></i>
+                                    <p class="small m-0 mt-1">Sepetiniz henüz boş.</p>
+                                </div>`;
+                            }
+                            if (badge) badge.innerText = "0 Ürün";
+                            if (totalSum) totalSum.innerText = "0,00 TL";
+                            if (remainingBudgetElement) {
+                                remainingBudgetElement.innerText = userBudget.toLocaleString('tr-TR', { minimumFractionDigits: 2 }) + " TL";
+                                remainingBudgetElement.className = "fw-bold text-success m-0";
+                            }
+                            if (progressBar) {
+                                progressBar.style.width = "0%";
+                                progressBar.className = "progress-bar bg-success";
+                            }
+                            if (statusText) statusText.innerText = `Bütçe: ${userBudget.toLocaleString('tr-TR')} TL | Tamamı duruyor`;
+                            return;
+                        }
+
+                        if (badge) badge.innerText = data.items.length + " Ürün";
+                        if (totalSum) totalSum.innerText = data.total.toLocaleString('tr-TR', { minimumFractionDigits: 2 }) + " TL";
+
+                        const remainingBudget = userBudget - data.total;
+                        if (remainingBudgetElement) {
+                            remainingBudgetElement.innerText = remainingBudget.toLocaleString('tr-TR', { minimumFractionDigits: 2 }) + " TL";
+                        }
+
+                        let usedPercentage = (data.total / userBudget) * 100;
+                        if (usedPercentage > 100) usedPercentage = 100;
+
+                        if (progressBar) progressBar.style.width = usedPercentage + "%";
+
+                        if (remainingBudget < 0) {
+                            if (remainingBudgetElement) remainingBudgetElement.className = "fw-bold text-danger m-0";
+                            if (progressBar) progressBar.className = "progress-bar bg-danger";
+                            if (statusText) statusText.innerHTML = `<span class="text-danger fw-bold">Bütçe ${Math.abs(remainingBudget).toLocaleString('tr-TR')} TL aşıldı!</span>`;
+                        } else if (usedPercentage >= 80) {
+                            if (remainingBudgetElement) remainingBudgetElement.className = "fw-bold text-warning m-0";
+                            if (progressBar) progressBar.className = "progress-bar bg-warning";
+                            if (statusText) statusText.innerText = `Bütçenin %${Math.round(usedPercentage)}'i kullanıldı.`;
+                        } else {
+                            if (remainingBudgetElement) remainingBudgetElement.className = "fw-bold text-success m-0";
+                            if (progressBar) progressBar.className = "progress-bar bg-success";
+                            if (statusText) statusText.innerText = `Bütçenin %${Math.round(usedPercentage)}'i kullanıldı.`;
+                        }
+
+                        data.items.forEach(item => {
+                            const itemHtml = `
+                            <div class="d-flex align-items-center justify-content-between mb-3 border-bottom pb-2">
+                                <div class="d-flex align-items-center">
+                                    <img src="${item.imageUrl}" class="rounded border me-2" style="width: 50px; height: 50px; object-fit: cover;" onerror="this.src='https://placehold.co/50x50?text=Oda'">
+                                    <div>
+                                        <h6 class="small fw-bold m-0 text-truncate" style="max-width: 130px;">${item.name}</h6>
+                                        <span class="text-danger small fw-bold">${item.price.toLocaleString('tr-TR')} TL</span>
+                                    </div>
+                                </div>
+                                <button type="button" class="btn btn-sm btn-danger px-2 py-1 fs-7" onclick="removeFromCart(${item.id})" style="font-size: 11px;">
+                                    <i class="bi bi-trash3-fill me-1"></i> Kaldır
+                                </button>
+                            </div>`;
+                            if (container) container.insertAdjacentHTML('beforeend', itemHtml);
+                        });
+                    }
+                })
+                .catch(error => console.error("Sepet yüklenirken hata oluştu:", error));
+        }
+
+        function clearDesign() {
+            if (!confirm("Tüm tasarımı sıfırlamak istediğinize emin misiniz?")) return;
+
+            const originalImage = document.getElementById("originalRoomImageHidden").value;
+
+            if (originalImage && originalImage.trim() !== "") {
+                const roomImg = document.getElementById("roomBackground");
+                if (roomImg) roomImg.src = originalImage;
+
+                const overlay = document.getElementById("furnitureOverlay");
+                if (overlay) {
+                    overlay.style.display = "none";
+                    overlay.src = "";
+                }
+
+                selectedFurnitureId = null;
+                document.getElementById('noteName').innerText = "...";
+                document.getElementById('noteSizeDisplay').innerText = "—";
+                document.getElementById('noteColor').innerText = "— %";
+                document.getElementById('totalPriceDisplay').innerText = "0,00 TL";
+
+                showPerspectivePoints();
+                alert("Tasarım temizlendi!");
+            } else {
+                alert("Temizlenecek bir oda fotoğrafı bulunamadı.");
+            }
+        }
+
+        function removeFromCart(id) {
+            if (!confirm("Bu ürünü sepetten çıkarmak istediğinize emin misiniz?")) return;
+
+            fetch('/Home/RemoveFromCart', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ furnitureId: parseInt(id, 10) })
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) loadCart();
+                else alert("Ürün sepetten silinemedi.");
+            })
+            .catch(error => console.error("Silme hatası:", error));
+        }
+
+        document.querySelectorAll('.perspective-dot').forEach(dot => {
+            dot.onmousedown = function (e) {
+                e.preventDefault();
+                let canvasBox = document.getElementById('previewCanvas');
+                let canvasRect = canvasBox.getBoundingClientRect();
+
+                function onMouseMove(e) {
+                    let x = e.clientX - canvasRect.left;
+                    let y = e.clientY - canvasRect.top;
+
+                    if (x < 0) x = 0;
+                    if (y < 0) y = 0;
+                    if (x > canvasRect.width) x = canvasRect.width;
+                    if (y > canvasRect.height) y = canvasRect.height;
+
+                    dot.style.left = (x - 10) + 'px';
+                    dot.style.top = (y - 10) + 'px';
+
+                    updatePerspectiveLines();
+                }
+
+                document.addEventListener('mousemove', onMouseMove);
+
+                document.onmouseup = function () {
+                    document.removeEventListener('mousemove', onMouseMove);
+                    document.onmouseup = null;
+                };
+            };
+        });
+
+        const form = document.querySelector('form');
+        if (form) {
+            form.addEventListener('submit', function (e) {
+                updatePerspectiveLines();
+            });
+        }
+
+        async function exportDesignToPdf() {
+            const canvasElement = document.getElementById('previewCanvas');
+            const selectedFurnitureName = document.getElementById('noteName').innerText;
+            const selectedFurniturePrice = document.getElementById('totalPriceDisplay').innerText;
+
+            if (!canvasElement) {
+                alert("İndirilecek bir tasarım alanı bulunamadı!");
+                return;
+            }
+
+            const btn = document.getElementById('btnExportPdf');
+            if (btn) {
+                btn.disabled = true;
+                btn.innerHTML = '<span class="spinner-border spinner-border-sm me-1"></span> Hazırlanıyor...';
+            }
+
+            try {
+                const canvas = await html2canvas(canvasElement, {
+                    useCORS: true,
+                    allowTaint: true,
+                    scale: 2
+                });
+
+                const imgData = canvas.toDataURL('image/png');
+                const { jsPDF } = window.jspdf;
+                const pdf = new jsPDF('p', 'mm', 'a4');
+
+                pdf.setFont("helvetica", "bold");
+                pdf.setFontSize(16);
+                pdf.setTextColor(220, 140, 0);
+                pdf.text("ISTIKBAL ODA TASARIM ASISTANI", 15, 20);
+
+                pdf.setFontSize(10);
+                pdf.setTextColor(100);
+                pdf.setFont("helvetica", "normal");
+                pdf.text("Tasarim Tarihi: " + new Date().toLocaleDateString('tr-TR'), 15, 27);
+
+                const imgWidth = 180;
+                const pageHeight = pdf.internal.pageSize.getHeight();
+                const imgHeight = (canvas.height * imgWidth) / canvas.width;
+
+                pdf.addImage(imgData, 'PNG', 15, 33, imgWidth, imgHeight);
+
+                let yPosition = 38 + imgHeight;
+
+                pdf.setFontSize(12);
+                pdf.setTextColor(0);
+                pdf.setFont("helvetica", "bold");
+                pdf.text("Secilen Urun Detaylari:", 15, yPosition);
+
+                pdf.setFontSize(10);
+                pdf.setFont("helvetica", "normal");
+                pdf.text("Mobilya Model: " + selectedFurnitureName, 15, yPosition + 7);
+                pdf.text("Fiyat: " + selectedFurniturePrice, 15, yPosition + 13);
+
+                pdf.save("Istikbal_Oda_Tasarimi.pdf");
+
+            } catch (error) {
+                console.error("PDF oluşturma hatası:", error);
+                alert("PDF oluşturulurken bir hata oluştu.");
+            } finally {
+                if (btn) {
+                    btn.disabled = false;
+                    btn.innerHTML = '<i class="bi bi-file-earmark-pdf me-1"></i> PDF İndir';
+                }
+            }
+        }
+    </script>
+}

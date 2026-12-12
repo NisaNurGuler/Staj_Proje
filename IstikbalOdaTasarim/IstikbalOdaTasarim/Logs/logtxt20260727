@@ -1,0 +1,64 @@
+2026-07-27 08:42:52.587 +03:00 [INF] User profile is available. Using 'C:\Users\nisanur.guler\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-27 08:42:53.357 +03:00 [INF] Now listening on: https://localhost:7212
+2026-07-27 08:42:53.360 +03:00 [INF] Now listening on: http://localhost:5106
+2026-07-27 08:42:53.513 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-27 08:42:53.577 +03:00 [INF] Hosting environment: Development
+2026-07-27 08:42:53.578 +03:00 [INF] Content root path: C:\Users\nisanur.guler\Desktop\Proje\IstikbalOdaTasarim\IstikbalOdaTasarim
+2026-07-27 08:42:54.912 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/ - null null
+2026-07-27 08:42:55.737 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-07-27 08:42:55.842 +03:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-07-27 08:42:57.491 +03:00 [INF] Ana sayfa ziyaret edildi
+2026-07-27 08:42:57.522 +03:00 [INF] Executing ViewResult, running view Index.
+2026-07-27 08:42:58.402 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/lib/bootstrap/dist/css/bootstrap.min.css - null null
+2026-07-27 08:42:58.403 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/css/site.css?v=j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg - null null
+2026-07-27 08:42:58.403 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/ - null null
+2026-07-27 08:42:58.442 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - null null
+2026-07-27 08:42:58.446 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-07-27 08:42:58.451 +03:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'C:\Users\nisanur.guler\Desktop\Proje\IstikbalOdaTasarim\IstikbalOdaTasarim\wwwroot\css\site.css'
+2026-07-27 08:42:58.453 +03:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-07-27 08:42:58.457 +03:00 [INF] HTTP GET /IstikbalOdaTasarim.styles.css responded 404 in 5.2068 ms
+2026-07-27 08:42:58.457 +03:00 [INF] HTTP GET /css/site.css responded 200 in 31.5728 ms
+2026-07-27 08:42:58.476 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/IstikbalOdaTasarim.styles.css - 404 0 null 32.3689ms
+2026-07-27 08:42:58.481 +03:00 [INF] Executed ViewResult - view Index executed in 963.1413ms.
+2026-07-27 08:42:58.492 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/css/site.css?v=j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg - 200 667 text/css 89.2463ms
+2026-07-27 08:42:58.498 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7212/IstikbalOdaTasarim.styles.css, Response status code: 404
+2026-07-27 08:42:58.513 +03:00 [INF] Ana sayfa ziyaret edildi
+2026-07-27 08:42:58.513 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) in 2663.1964ms
+2026-07-27 08:42:58.519 +03:00 [INF] Executing ViewResult, running view Index.
+2026-07-27 08:42:58.527 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/lib/jquery/dist/jquery.min.js - null null
+2026-07-27 08:42:58.535 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-07-27 08:42:58.567 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/lib/bootstrap/dist/js/bootstrap.bundle.min.js - null null
+2026-07-27 08:42:58.571 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2026-07-27 08:42:58.576 +03:00 [INF] HTTP GET / responded 200 in 3232.5293 ms
+2026-07-27 08:42:58.604 +03:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'C:\Users\nisanur.guler\Desktop\Proje\IstikbalOdaTasarim\IstikbalOdaTasarim\wwwroot\js\site.js'
+2026-07-27 08:42:58.650 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/ - 200 null text/html; charset=utf-8 3767.106ms
+2026-07-27 08:42:58.671 +03:00 [INF] HTTP GET /js/site.js responded 200 in 68.8880 ms
+2026-07-27 08:42:58.700 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-27 08:42:58.701 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/_vs/browserLink - null null
+2026-07-27 08:42:58.717 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 231 text/javascript 146.3615ms
+2026-07-27 08:42:58.741 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_framework/aspnetcore-browser-refresh.js - 200 14957 application/javascript; charset=utf-8 40.9615ms
+2026-07-27 08:42:58.801 +03:00 [INF] Executed ViewResult - view Index executed in 281.9055ms.
+2026-07-27 08:42:58.825 +03:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js'. Physical path: 'C:\Users\nisanur.guler\Desktop\Proje\IstikbalOdaTasarim\IstikbalOdaTasarim\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js'
+2026-07-27 08:42:58.910 +03:00 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css'. Physical path: 'C:\Users\nisanur.guler\Desktop\Proje\IstikbalOdaTasarim\IstikbalOdaTasarim\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css'
+2026-07-27 08:42:58.921 +03:00 [INF] Sending file. Request path: '/lib/jquery/dist/jquery.min.js'. Physical path: 'C:\Users\nisanur.guler\Desktop\Proje\IstikbalOdaTasarim\IstikbalOdaTasarim\wwwroot\lib\jquery\dist\jquery.min.js'
+2026-07-27 08:42:58.924 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani) in 463.598ms
+2026-07-27 08:42:58.928 +03:00 [INF] HTTP GET /lib/bootstrap/dist/js/bootstrap.bundle.min.js responded 200 in 340.6754 ms
+2026-07-27 08:42:58.934 +03:00 [INF] HTTP GET /lib/bootstrap/dist/css/bootstrap.min.css responded 200 in 520.6020 ms
+2026-07-27 08:42:58.937 +03:00 [INF] HTTP GET /lib/jquery/dist/jquery.min.js responded 200 in 366.9467 ms
+2026-07-27 08:42:58.941 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.Index (IstikbalOdaTasarimAsistani)'
+2026-07-27 08:42:58.970 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/_vs/browserLink - 200 null text/javascript; charset=UTF-8 269.5359ms
+2026-07-27 08:42:58.972 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/lib/bootstrap/dist/js/bootstrap.bundle.min.js - 200 80721 text/javascript 404.8226ms
+2026-07-27 08:42:58.976 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/lib/bootstrap/dist/css/bootstrap.min.css - 200 232803 text/css 574.0845ms
+2026-07-27 08:42:58.982 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/lib/jquery/dist/jquery.min.js - 200 87533 text/javascript 455.5342ms
+2026-07-27 08:42:58.987 +03:00 [INF] HTTP GET / responded 200 in 542.7884 ms
+2026-07-27 08:42:59.040 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/ - 200 null text/html; charset=utf-8 636.5002ms
+2026-07-27 08:42:59.167 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/Home/GetCartItems - null null
+2026-07-27 08:42:59.217 +03:00 [INF] Executing endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani)'
+2026-07-27 08:42:59.230 +03:00 [INF] Route matched with {action = "GetCartItems", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetCartItems() on controller IstikbalOdaTasarimAsistani.Controllers.HomeController (IstikbalOdaTasarimAsistani).
+2026-07-27 08:42:59.279 +03:00 [INF] Executing JsonResult, writing value of type '<>f__AnonymousType5`4[[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[<>f__AnonymousType4`5[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], IstikbalOdaTasarimAsistani, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-07-27 08:42:59.333 +03:00 [INF] Executed action IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani) in 93.0076ms
+2026-07-27 08:42:59.368 +03:00 [INF] Executed endpoint 'IstikbalOdaTasarimAsistani.Controllers.HomeController.GetCartItems (IstikbalOdaTasarimAsistani)'
+2026-07-27 08:42:59.372 +03:00 [INF] HTTP GET /Home/GetCartItems responded 200 in 170.0659 ms
+2026-07-27 08:42:59.386 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/Home/GetCartItems - 200 null application/json; charset=utf-8 218.679ms
+2026-07-27 08:43:14.582 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7212/metrics - null null
+2026-07-27 08:43:14.815 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7212/metrics - 200 null text/plain; version=0.0.4; charset=utf-8 233.2857ms

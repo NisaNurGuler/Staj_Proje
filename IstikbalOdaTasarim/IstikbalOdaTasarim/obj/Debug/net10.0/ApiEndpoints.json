@@ -1,0 +1,202 @@
+[
+  {
+    "ContainingType": "IstikbalOdaTasarimAsistani.Controllers.TasarimApiController",
+    "Method": "Search",
+    "RelativePath": "api/v1/TasarimApi/ara/{kelime}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "kelime",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstikbalOdaTasarimAsistani.Controllers.TasarimApiController",
+    "Method": "GetStatus",
+    "RelativePath": "api/v1/TasarimApi/durum",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstikbalOdaTasarimAsistani.Controllers.TasarimApiController",
+    "Method": "AddFurniture",
+    "RelativePath": "api/v1/TasarimApi/ekle",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "yeniMobilya",
+        "Type": "IstikbalOdaTasarimAsistani.Models.Entities.Furniture",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstikbalOdaTasarimAsistani.Controllers.TasarimApiController",
+    "Method": "GetByPriceRange",
+    "RelativePath": "api/v1/TasarimApi/fiyat-filtre",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "min",
+        "Type": "System.Decimal",
+        "IsRequired": false
+      },
+      {
+        "Name": "max",
+        "Type": "System.Decimal",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstikbalOdaTasarimAsistani.Controllers.TasarimApiController",
+    "Method": "UpdateFurniture",
+    "RelativePath": "api/v1/TasarimApi/guncelle/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "guncelMobilya",
+        "Type": "IstikbalOdaTasarimAsistani.Models.Entities.Furniture",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstikbalOdaTasarimAsistani.Controllers.TasarimApiController",
+    "Method": "GetStats",
+    "RelativePath": "api/v1/TasarimApi/istatistikler",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstikbalOdaTasarimAsistani.Controllers.TasarimApiController",
+    "Method": "GetByCategory",
+    "RelativePath": "api/v1/TasarimApi/kategori/{category}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "category",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstikbalOdaTasarimAsistani.Controllers.TasarimApiController",
+    "Method": "Login",
+    "RelativePath": "api/v1/TasarimApi/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "IstikbalOdaTasarimAsistani.Controllers.LoginModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstikbalOdaTasarimAsistani.Controllers.TasarimApiController",
+    "Method": "GetById",
+    "RelativePath": "api/v1/TasarimApi/mobilya/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstikbalOdaTasarimAsistani.Controllers.TasarimApiController",
+    "Method": "GetFurnitures",
+    "RelativePath": "api/v1/TasarimApi/mobilyalar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstikbalOdaTasarimAsistani.Controllers.TasarimApiController",
+    "Method": "Register",
+    "RelativePath": "api/v1/TasarimApi/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "IstikbalOdaTasarimAsistani.Controllers.RegisterRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstikbalOdaTasarimAsistani.Controllers.TasarimApiController",
+    "Method": "DeleteFurniture",
+    "RelativePath": "api/v1/TasarimApi/sil/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IstikbalOdaTasarimAsistani.Controllers.TasarimApiController",
+    "Method": "GetSorted",
+    "RelativePath": "api/v1/TasarimApi/siralama",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tip",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

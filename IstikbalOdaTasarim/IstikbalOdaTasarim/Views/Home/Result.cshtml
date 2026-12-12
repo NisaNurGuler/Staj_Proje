@@ -1,0 +1,53 @@
+﻿@model List<IstikbalOdaTasarimAsistani.Models.Entities.Furniture>
+@{
+    ViewData["Title"] = "Tasarım Sonuçları";
+}
+<div class="container mt-4">
+    <h2 class="text-center-text-success mb-4">Oda Analiz Sonuçları</h2>
+    <div class="row mb-5 p-3 bg-light rounded shadow-sm align-items-center">
+        <div class="col-md-4 text-center">
+            <h5>Yüklediğiniz Resim</h5>
+            <img src="@ViewBag.RoomImage" class="img-fluid rounded shadow" style="max-height: 200px;" />
+        </div>
+        <div class="col-md-4 text-center">
+            <h5> Tespit Edilen Duvar/Oda Rengi</h5>
+            <div class="d-inline-block rounded-circle-shadow" style="width:60px; height:60px; background-color: @ViewBag.DetectedColor"></div>
+            <p class="fw-bold mt-2">@ViewBag.DetectedColor</p>
+        </div>
+        <div class="col-md-4 text-center">
+            <h5>Belirttiğiniz Bütçe</h5>
+            <h4 class="text-primary">@string.Format("{0:C2},ViewBag.Budget")</h4>
+        </div>
+        <h3 class="mb-4 border-bottom pb-2 text-secondary">Sizin İçin Seçtiğimiz Mobilyalar</h3>
+        <div class="row">
+            @if (Model !=null && Model.Any())
+            {
+                @foreach (var furniture in Model)
+                {
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="@furniture.ImageUrl" class="card-img-top" alt="@furniture.Name" style="height:200px; object-fit:cover;" onerror="this.src='https://placehold.co/600x400?text=Istikbal+Mobilya'" />
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">@furniture.Name</h5>
+                                <p class="card-text text-muted mb-4">Kategori: @furniture.Category</p>
+                                <div class="mt-auto d-flex justify-content-between align-items-center">
+                                    <span class="badge" style="background-color: @furniture.ColorHex; border: 1px solid #ccc; width: 30px; height: 30px; border-radius: 50%;"> </span>
+                                    <h5 class="text-danger fw-bold m-0">@string.Format("{0:C2}", furniture.Price)</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            }
+            else
+            {
+                <div class="col-12 text-center">
+                    <p class="alert alert-warning">Bütçenize ve oda renginize uygun mobilya bulunamadı.</p>
+                </div>
+            }
+        </div>
+        <div class="text-center mt-4">
+            <a asp-action="Index" class="btn btn-secondary">Yeniden Analiz Et </a>
+        </div>
+    </div>
+</div>
